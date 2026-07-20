@@ -1,0 +1,1037 @@
+/* Season 2 — Crossed Paths / Loong Haven */
+.season-two-page {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(116,183,164,.14), transparent 28%),
+    radial-gradient(circle at 85% 16%, rgba(225,164,84,.12), transparent 30%),
+    #0b1017;
+}
+
+.season2-main {
+  position: relative;
+  z-index: 2;
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 75px 32px 100px;
+}
+
+.season2-ambient {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.cloud {
+  position: absolute;
+  width: 55vw;
+  height: 20vh;
+  border-radius: 50%;
+  background: rgba(157,219,211,.08);
+  filter: blur(55px);
+  animation: cloudDrift 42s ease-in-out infinite alternate;
+}
+
+.cloud--one { top: 12%; left: -20%; }
+.cloud--two { right: -25%; bottom: 14%; animation-duration: 58s; }
+
+.leaf {
+  position: absolute;
+  width: 12px;
+  height: 7px;
+  border-radius: 80% 20%;
+  background: linear-gradient(90deg,#e99a52,#d46f43);
+  opacity: .3;
+  animation: leafFall 18s linear infinite;
+}
+
+.leaf--one { top: 12%; left: 18%; }
+.leaf--two { top: 30%; left: 70%; animation-delay: 6s; }
+.leaf--three { top: 55%; left: 40%; animation-delay: 11s; }
+
+.season2-hero {
+  display: grid;
+  grid-template-columns: .86fr 1.14fr;
+  align-items: center;
+  gap: 54px;
+  min-height: 700px;
+}
+
+.season2-kicker,
+.section-label,
+.season2-heading span,
+.companion-card > div > span,
+.class-grid article > span {
+  color: #dfa75d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.season2-hero h1,
+.season2-heading h2,
+.season2-copy-card h2 {
+  margin: 12px 0 18px;
+  font-family: "Cinzel", serif;
+}
+
+.season2-hero h1 {
+  font-size: clamp(55px, 8vw, 100px);
+  line-height: .95;
+  color: transparent;
+  background: linear-gradient(110deg,#fff3cb,#e6b769 42%,#7cc7bd 76%,#d96f51);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.season2-hero p,
+.season2-heading p,
+.season2-copy-card p,
+.location-card p,
+.companion-card p,
+.class-grid p,
+.season2-note p {
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.season2-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.art-card {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid rgba(120,194,181,.25);
+  border-radius: 20px;
+  background: rgba(15,22,31,.82);
+  box-shadow: 0 28px 80px rgba(0,0,0,.36);
+}
+
+.art-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s ease, filter .6s ease;
+}
+
+.art-card:hover img {
+  transform: scale(1.018);
+  filter: saturate(1.06);
+}
+
+.season2-cover {
+  height: min(760px, 76vh);
+}
+
+.season2-cover img {
+  object-position: center;
+}
+
+.content-split {
+  display: grid;
+  grid-template-columns: .82fr 1.18fr;
+  align-items: center;
+  gap: 42px;
+  margin: 105px 0 125px;
+}
+
+.season2-copy-card {
+  padding: 34px;
+  border: 1px solid rgba(222,166,88,.18);
+  border-radius: 18px;
+  background:
+    linear-gradient(145deg, rgba(224,166,88,.06), rgba(111,185,169,.045)),
+    rgba(17,24,34,.8);
+}
+
+.season2-copy-card h2 {
+  font-size: clamp(38px,5vw,58px);
+}
+
+.art-card--landscape {
+  min-height: 440px;
+}
+
+.season2-section {
+  margin: 125px 0;
+}
+
+.season2-heading {
+  max-width: 780px;
+  margin-bottom: 34px;
+}
+
+.season2-heading h2 {
+  font-size: clamp(40px,5vw,64px);
+}
+
+.kingdom-feature {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.art-card--map {
+  min-height: 560px;
+}
+
+.kingdom-facts {
+  display: grid;
+  gap: 12px;
+}
+
+.kingdom-facts article {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 22px;
+  border: 1px solid rgba(255,255,255,.075);
+  border-radius: 15px;
+  background: rgba(16,23,33,.82);
+}
+
+.kingdom-facts strong {
+  margin-bottom: 7px;
+  font-family: "Cinzel", serif;
+  font-size: 19px;
+}
+
+.kingdom-facts span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.location-showcase {
+  display: grid;
+  gap: 44px;
+}
+
+.location-card {
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  align-items: center;
+  gap: 34px;
+}
+
+.location-card--reverse {
+  grid-template-columns: .75fr 1.25fr;
+}
+
+.location-card--reverse figure {
+  order: 2;
+}
+
+.location-card .art-card {
+  min-height: 420px;
+}
+
+.location-card > div {
+  padding: 24px;
+}
+
+.location-card > div > span {
+  color: rgba(223,167,93,.45);
+  font-family: "Cinzel", serif;
+  font-size: 54px;
+}
+
+.location-card h3,
+.companion-card h3,
+.class-grid h3 {
+  margin: 6px 0 12px;
+  font-family: "Cinzel", serif;
+}
+
+.location-card h3 {
+  font-size: 34px;
+}
+
+.companion-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 18px;
+}
+
+.companion-card {
+  overflow: hidden;
+  border: 1px solid rgba(120,194,181,.2);
+  border-radius: 18px;
+  background: rgba(16,23,33,.82);
+}
+
+.companion-card--accent {
+  border-color: rgba(224,166,88,.24);
+}
+
+.companion-card figure {
+  height: 600px;
+  margin: 0;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(120,194,181,.13), transparent 42%),
+    rgba(255,255,255,.015);
+}
+
+.companion-card figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.companion-card > div {
+  padding: 26px;
+}
+
+.companion-card h3 {
+  font-size: 36px;
+}
+
+.class-hero {
+  height: min(780px, 78vh);
+  margin-bottom: 22px;
+}
+
+.class-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 12px;
+}
+
+.class-grid article {
+  padding: 22px;
+  border: 1px solid rgba(255,255,255,.075);
+  border-radius: 15px;
+  background:
+    linear-gradient(145deg,rgba(111,185,169,.06),rgba(224,160,83,.045)),
+    rgba(16,23,33,.82);
+}
+
+.class-grid h3 {
+  font-size: 25px;
+}
+
+.class-grid ul {
+  display: grid;
+  gap: 6px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.class-grid li {
+  padding: 7px 9px;
+  border: 1px solid rgba(224,166,88,.15);
+  border-radius: 8px;
+  color: #dcd5c8;
+  background: rgba(224,166,88,.04);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.season2-note {
+  padding: 24px;
+  border: 1px solid rgba(120,194,181,.24);
+  border-radius: 15px;
+  background: rgba(111,185,169,.06);
+}
+
+.season2-note p { margin-bottom: 0; }
+
+@keyframes cloudDrift {
+  from { transform: translateX(-5%); }
+  to { transform: translateX(32%); }
+}
+
+@keyframes leafFall {
+  0% { transform: translate3d(0,-20px,0) rotate(0); opacity:0; }
+  10% { opacity:.32; }
+  100% { transform: translate3d(30vw,50vh,0) rotate(540deg); opacity:0; }
+}
+
+@media (max-width: 1050px) {
+  .season2-hero,
+  .content-split,
+  .kingdom-feature,
+  .location-card,
+  .location-card--reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .location-card--reverse figure {
+    order: 0;
+  }
+
+  .class-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .season2-cover {
+    height: 680px;
+  }
+}
+
+@media (max-width: 720px) {
+  .season2-main {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .season2-actions {
+    flex-direction: column;
+  }
+
+  .companion-grid,
+  .class-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .season2-cover,
+  .companion-card figure,
+  .class-hero {
+    height: auto;
+    max-height: none;
+  }
+
+  .season2-cover img,
+  .companion-card figure img,
+  .class-hero img {
+    height: auto;
+  }
+
+  .location-card .art-card,
+  .art-card--landscape,
+  .art-card--map {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud,
+  .leaf,
+  .art-card img {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+/* v13 refinements */
+.class-hero {
+  height: auto;
+  min-height: 0;
+  padding: 12px;
+  background:
+    radial-gradient(circle at 50% 12%, rgba(124,199,189,.18), transparent 32%),
+    linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01)),
+    rgba(18,26,37,.84);
+}
+
+.class-hero img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center center;
+}
+
+.class-grid {
+  align-items: stretch;
+}
+
+.class-grid article {
+  display: flex;
+  flex-direction: column;
+}
+
+.class-grid p {
+  font-size: 16px;
+}
+
+.skill-list {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid rgba(224,166,88,.18);
+  border-radius: 12px;
+  color: #f1ebe0;
+  background: rgba(224,166,88,.05);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.skill-list li img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  flex: 0 0 34px;
+  box-shadow: 0 6px 12px rgba(0,0,0,.18);
+}
+
+.skill-list li span {
+  font-size: 14px;
+}
+
+@media (max-width: 720px) {
+  .class-hero {
+    padding: 8px;
+  }
+
+  .skill-list li {
+    padding: 10px;
+  }
+
+  .skill-list li img {
+    width: 30px;
+    height: 30px;
+    flex-basis: 30px;
+  }
+}
+
+
+/* v14 — Season 2 palette and atmosphere refresh */
+.season-two-page {
+  background:
+    radial-gradient(circle at 18% 14%, rgba(189, 239, 231, .45), transparent 24%),
+    radial-gradient(circle at 82% 12%, rgba(255, 221, 161, .34), transparent 20%),
+    radial-gradient(circle at 50% 42%, rgba(162, 229, 221, .16), transparent 30%),
+    linear-gradient(180deg, #122433 0%, #163445 18%, #1c3d4a 34%, #183843 52%, #10212c 100%);
+}
+
+.season-two-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0)),
+    radial-gradient(circle at 50% 0%, rgba(255,244,213,.08), transparent 35%);
+  z-index: 0;
+}
+
+.season2-main {
+  max-width: 1320px;
+}
+
+.season2-hero__copy {
+  padding: 30px;
+  border: 1px solid rgba(211, 228, 223, .18);
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(8,22,33,.52), rgba(20,39,49,.34));
+  backdrop-filter: blur(10px);
+  box-shadow: 0 24px 60px rgba(0,0,0,.18);
+}
+
+.season2-kicker,
+.section-label,
+.season2-heading span,
+.companion-card > div > span,
+.class-grid article > span {
+  color: #efc780;
+}
+
+.season2-heading h2,
+.season2-copy-card h2,
+.location-card h3,
+.companion-card h3,
+.class-grid h3 {
+  color: #f8f3e9;
+}
+
+.season2-copy-card,
+.class-grid article,
+.kingdom-facts article,
+.companion-card,
+.season2-note {
+  background:
+    linear-gradient(145deg, rgba(26, 51, 65, .78), rgba(21, 35, 47, .72));
+  border-color: rgba(154, 213, 205, .18);
+}
+
+.art-card {
+  background: rgba(227, 241, 239, .08);
+  border-color: rgba(160, 221, 214, .22);
+}
+
+.cloud {
+  background: rgba(228,245,245,.16);
+  filter: blur(38px);
+}
+.cloud--one { top: 7%; left: -18%; width: 44vw; height: 18vh; }
+.cloud--two { right: -16%; top: 22%; width: 38vw; height: 16vh; animation-duration: 54s; }
+.cloud--three { left: 12%; bottom: 18%; width: 28vw; height: 12vh; animation-duration: 46s; }
+.cloud--four { right: 8%; bottom: 8%; width: 32vw; height: 14vh; animation-duration: 65s; }
+
+.leaf {
+  width: 15px;
+  height: 9px;
+  opacity: .55;
+  background: linear-gradient(90deg, #f0cf8b, #d98949 60%, #bb6b3b);
+  box-shadow: 0 0 12px rgba(226, 170, 96, .16);
+}
+.leaf--one { top: 8%; left: 10%; animation-duration: 16s; }
+.leaf--two { top: 18%; left: 72%; animation-delay: 3s; animation-duration: 18s; }
+.leaf--three { top: 28%; left: 42%; animation-delay: 7s; animation-duration: 20s; }
+.leaf--four { top: 34%; left: 84%; animation-delay: 2s; animation-duration: 17s; }
+.leaf--five { top: 48%; left: 12%; animation-delay: 10s; animation-duration: 22s; }
+.leaf--six { top: 58%; left: 62%; animation-delay: 4s; animation-duration: 19s; }
+.leaf--seven { top: 66%; left: 30%; animation-delay: 11s; animation-duration: 21s; }
+.leaf--eight { top: 76%; left: 82%; animation-delay: 6s; animation-duration: 20s; }
+
+.season2-cover {
+  height: min(720px, 72vh);
+}
+
+.class-hero {
+  max-width: 920px;
+  margin: 8px auto 28px;
+  padding: 10px;
+  background: linear-gradient(180deg, rgba(245,250,248,.06), rgba(245,250,248,.02)), rgba(12, 27, 37, .68);
+}
+
+.class-hero img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  object-position: center top;
+}
+
+.class-grid {
+  gap: 16px;
+}
+
+.skill-list li {
+  background: rgba(248, 221, 158, .08);
+  border-color: rgba(239, 199, 128, .22);
+}
+
+.skill-list li img {
+  background: rgba(255,255,255,.06);
+}
+
+@keyframes leafFall {
+  0% { transform: translate3d(0,-25px,0) rotate(0) scale(.95); opacity: 0; }
+  10% { opacity: .5; }
+  50% { opacity: .72; }
+  100% { transform: translate3d(24vw,56vh,0) rotate(520deg) scale(1.08); opacity: 0; }
+}
+
+@media (max-width: 1050px) {
+  .class-hero {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 720px) {
+  .season2-hero__copy {
+    padding: 22px;
+  }
+
+  .cloud {
+    filter: blur(32px);
+  }
+
+  .class-hero img {
+    max-height: 360px;
+  }
+}
+
+
+/* v15 — Premium refinement */
+.season-two-page {
+  --s2-jade: #86cfc2;
+  --s2-jade-deep: #2d6f73;
+  --s2-sky: #bfe9ec;
+  --s2-cream: #fff5dd;
+  --s2-gold: #efc780;
+  --s2-coral: #df8563;
+  --s2-ink: #102532;
+  --s2-panel: rgba(21, 48, 61, .76);
+  --s2-panel-strong: rgba(15, 36, 49, .9);
+}
+
+.season2-main {
+  padding-top: 56px;
+}
+
+.season2-hero {
+  position: relative;
+  min-height: 680px;
+  padding: 28px;
+  border: 1px solid rgba(190, 232, 226, .16);
+  border-radius: 30px;
+  background:
+    radial-gradient(circle at 14% 18%, rgba(255, 238, 194, .12), transparent 32%),
+    radial-gradient(circle at 82% 14%, rgba(156, 224, 217, .14), transparent 30%),
+    linear-gradient(140deg, rgba(15, 41, 54, .86), rgba(24, 57, 68, .68));
+  box-shadow: 0 35px 100px rgba(2, 14, 22, .28);
+  overflow: hidden;
+}
+
+.season2-hero::before,
+.season2-hero::after {
+  position: absolute;
+  content: "";
+  pointer-events: none;
+}
+
+.season2-hero::before {
+  inset: 0;
+  background:
+    linear-gradient(105deg, rgba(255,255,255,.025), transparent 35%),
+    radial-gradient(circle at 25% 90%, rgba(223,133,99,.08), transparent 26%);
+}
+
+.season2-hero::after {
+  right: -90px;
+  bottom: -95px;
+  width: 330px;
+  height: 180px;
+  border-radius: 50%;
+  background: rgba(218, 242, 239, .08);
+  filter: blur(28px);
+}
+
+.season2-hero__copy,
+.season2-cover {
+  position: relative;
+  z-index: 1;
+}
+
+.season2-hero__copy {
+  border-color: rgba(255,255,255,.08);
+  background:
+    linear-gradient(145deg, rgba(6, 27, 37, .62), rgba(29, 64, 72, .36));
+}
+
+.season2-hero__copy p {
+  max-width: 580px;
+  font-size: 17px;
+}
+
+.season2-hero h1 {
+  letter-spacing: -.02em;
+  text-shadow: 0 10px 35px rgba(5, 20, 28, .28);
+}
+
+.season2-actions .button {
+  border-radius: 12px;
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.season2-cover {
+  height: min(660px, 68vh);
+  border-radius: 24px;
+  box-shadow: 0 25px 70px rgba(1, 14, 21, .34);
+}
+
+.season2-cover img {
+  object-position: center 46%;
+}
+
+.season2-divider {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 14px;
+  max-width: 520px;
+  margin: 82px auto 0;
+  opacity: .74;
+}
+
+.season2-divider span {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(239,199,128,.5));
+}
+
+.season2-divider span:last-child {
+  background: linear-gradient(90deg, rgba(134,207,194,.5), transparent);
+}
+
+.season2-divider b {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid rgba(239,199,128,.28);
+  border-radius: 50%;
+  color: var(--s2-gold);
+  background: rgba(13, 35, 47, .68);
+  font-family: "Cinzel", serif;
+  font-size: 13px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.18);
+}
+
+.season2-section,
+.content-split {
+  position: relative;
+  margin-top: 72px;
+  margin-bottom: 110px;
+}
+
+.season2-section::before {
+  position: absolute;
+  inset: -28px -20px;
+  z-index: -1;
+  content: "";
+  border-radius: 30px;
+  background: linear-gradient(180deg, rgba(255,255,255,.015), rgba(255,255,255,0));
+}
+
+.season2-heading {
+  position: relative;
+  padding-left: 18px;
+}
+
+.season2-heading::before {
+  position: absolute;
+  top: 4px;
+  bottom: 2px;
+  left: 0;
+  width: 3px;
+  border-radius: 999px;
+  content: "";
+  background: linear-gradient(180deg, var(--s2-gold), var(--s2-jade));
+}
+
+.season2-heading p {
+  max-width: 720px;
+  font-size: 16px;
+}
+
+.season2-copy-card {
+  box-shadow: 0 28px 70px rgba(4, 18, 25, .2);
+}
+
+.art-card {
+  border-radius: 22px;
+}
+
+.art-card--landscape,
+.art-card--map {
+  box-shadow: 0 25px 75px rgba(1, 15, 22, .24);
+}
+
+.kingdom-feature {
+  gap: 22px;
+}
+
+.kingdom-facts article {
+  position: relative;
+  overflow: hidden;
+  min-height: 150px;
+  transition: transform .25s ease, border-color .25s ease, background .25s ease;
+}
+
+.kingdom-facts article::after {
+  position: absolute;
+  right: -24px;
+  bottom: -24px;
+  width: 90px;
+  height: 90px;
+  border: 1px solid rgba(134,207,194,.12);
+  border-radius: 50%;
+  content: "";
+}
+
+.kingdom-facts article:hover {
+  transform: translateY(-3px);
+  border-color: rgba(239,199,128,.28);
+  background: linear-gradient(145deg, rgba(31, 65, 75, .88), rgba(22, 43, 55, .8));
+}
+
+.location-showcase {
+  gap: 56px;
+}
+
+.location-card {
+  position: relative;
+  gap: 28px;
+  padding: 18px;
+  border: 1px solid rgba(159, 216, 208, .12);
+  border-radius: 24px;
+  background: linear-gradient(145deg, rgba(25, 54, 66, .52), rgba(16, 35, 47, .38));
+  box-shadow: 0 22px 65px rgba(2, 16, 23, .16);
+}
+
+.location-card > div {
+  padding: 18px 24px;
+}
+
+.location-card > div > span {
+  font-size: 44px;
+  color: rgba(239,199,128,.32);
+}
+
+.location-card h3 {
+  font-size: clamp(30px, 3vw, 42px);
+}
+
+.companion-grid {
+  gap: 24px;
+}
+
+.companion-card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  box-shadow: 0 25px 75px rgba(2, 16, 23, .2);
+  transition: transform .28s ease, border-color .28s ease;
+}
+
+.companion-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(239,199,128,.32);
+}
+
+.companion-card figure {
+  height: 520px;
+  background:
+    radial-gradient(circle at 50% 38%, rgba(196, 238, 233, .18), transparent 45%),
+    linear-gradient(180deg, rgba(239, 248, 245, .035), rgba(239, 248, 245, .005));
+}
+
+.companion-card > div {
+  border-top: 1px solid rgba(255,255,255,.055);
+}
+
+.class-hero {
+  max-width: 780px;
+  margin-bottom: 34px;
+  border-radius: 24px;
+}
+
+.class-hero img {
+  max-height: 440px;
+}
+
+.class-grid {
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 18px;
+}
+
+.class-grid article {
+  position: relative;
+  min-height: 100%;
+  padding: 26px;
+  border-radius: 20px;
+  box-shadow: 0 22px 60px rgba(2, 15, 22, .18);
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.class-grid article:hover {
+  transform: translateY(-4px);
+  border-color: rgba(239,199,128,.3);
+  box-shadow: 0 30px 80px rgba(2, 15, 22, .26);
+}
+
+.class-grid article > span {
+  font-size: 10px;
+}
+
+.class-grid h3 {
+  font-size: 30px;
+}
+
+.class-grid p {
+  max-width: 420px;
+}
+
+.skill-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.skill-list li {
+  min-height: 58px;
+  background: linear-gradient(145deg, rgba(255, 231, 176, .09), rgba(122, 199, 190, .035));
+  transition: transform .2s ease, background .2s ease, border-color .2s ease;
+}
+
+.skill-list li:hover {
+  transform: translateX(3px);
+  border-color: rgba(239,199,128,.38);
+  background: linear-gradient(145deg, rgba(255, 231, 176, .14), rgba(122, 199, 190, .055));
+}
+
+.skill-list li img {
+  width: 38px;
+  height: 38px;
+  flex-basis: 38px;
+}
+
+.season2-note {
+  margin-top: 60px;
+  padding: 28px;
+  border-radius: 18px;
+}
+
+.site-footer {
+  background: rgba(9, 24, 33, .68);
+  border-top-color: rgba(162, 220, 212, .14);
+}
+
+@media (max-width: 1050px) {
+  .season2-hero {
+    padding: 22px;
+  }
+
+  .class-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-list {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .season2-main {
+    padding-top: 28px;
+  }
+
+  .season2-hero {
+    padding: 14px;
+    border-radius: 22px;
+  }
+
+  .season2-hero__copy {
+    padding: 20px;
+  }
+
+  .season2-divider {
+    margin-top: 54px;
+  }
+
+  .location-card {
+    padding: 12px;
+  }
+
+  .companion-card figure {
+    height: auto;
+  }
+
+  .class-grid article {
+    padding: 20px;
+  }
+
+  .skill-list {
+    grid-template-columns: 1fr;
+  }
+}

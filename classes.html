@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="assets/favicon.png" rel="icon" type="image/png"/>
+<title>Classes | Sword x Staff Hub</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<link href="classes.css" rel="stylesheet"/>
+<link href="theme-light.css" rel="stylesheet"/>
+<link href="i18n.css" rel="stylesheet"/></head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html">
+<span class="brand__mark"><img alt="Logo Sword x Staff Hub" src="assets/sword-staff-logo.png"/></span>
+<span class="brand__text"><strong>Sword x Staff Hub</strong><small>Community guide</small></span>
+</a>
+<button aria-label="Abrir menu" class="menu-button" id="menuButton"><span></span><span></span><span></span></button>
+<nav class="main-nav" id="mainNav">
+<a href="index.html">Início</a>
+<a href="timeline.html">Timeline</a>
+<a class="active" href="classes.html">Classes</a>
+<a href="tierlist.html">Tier List</a>
+<a href="guides.html">Guias</a>
+<a href="lore.html">Lore</a>
+<a href="codex.html">Codex</a>
+<a href="discussion.html">Discussão</a>
+<a href="codes.html">Códigos</a>
+</nav>
+</header>
+<main class="classes-page">
+<div aria-hidden="true" class="classes-floating-art"><img alt="" src="assets/season2/season2-classes.png"/></div>
+<section class="classes-hero">
+<div class="classes-hero__copy">
+<span class="section-kicker">Painel de hierarquia</span>
+<h1>Árvore de Progressão das Classes</h1>
+<p>
+          Warrior e Mage aparecem apenas uma vez no Tier 1. Cada classe base divide-se
+          em dois ramos distintos a partir do Tier 2, seguindo depois até ao Tier 7.
+        </p>
+<div class="hero-tags">
+<span>2 classes base</span>
+<span>4 ramos</span>
+<span>Tier 1 → Tier 7</span>
+</div>
+</div>
+<aside class="classes-summary">
+<span class="classes-summary__label">Tier 7</span>
+<ul>
+<li><strong>Warrior ofensivo:</strong> Annihilator</li>
+<li><strong>Warrior defensivo:</strong> Seraph</li>
+<li><strong>Mage dano:</strong> Voidcaller</li>
+<li><strong>Mage controlo:</strong> Ascendant</li>
+</ul>
+</aside>
+</section>
+<section class="hierarchy-overview">
+<div class="panel-header">
+<div>
+<span class="section-kicker">Estrutura principal</span>
+<h2>T1 até T7</h2>
+</div>
+<p>As ligações mostram onde cada classe base se divide nos seus dois caminhos.</p>
+</div>
+<div aria-label="Árvore de progressão das classes de Tier 1 a Tier 7" class="class-tree">
+<div class="tier-head">T1</div>
+<div class="tier-head">T2</div>
+<div class="tier-head">T3</div>
+<div class="tier-head">T4</div>
+<div class="tier-head">T5</div>
+<div class="tier-head">T6</div>
+<div class="tier-head">T7</div>
+<div class="tree-family tree-family--warrior">
+<article class="class-node class-node--base class-node--warrior-base" style="grid-column:1;grid-row:1 / span 2">
+<small>Tier 1</small><strong>Warrior</strong>
+</article>
+<article class="class-node class-node--warrior-offense" style="grid-column:2;grid-row:1"><small>Tier 2</small><strong>Duelist</strong></article>
+<article class="class-node class-node--warrior-offense" style="grid-column:3;grid-row:1"><small>Tier 3</small><strong>Berserker</strong></article>
+<article class="class-node class-node--featured class-node--warrior-offense" style="grid-column:4;grid-row:1"><small>Tier 4</small><strong>Conqueror</strong></article>
+<article class="class-node class-node--warrior-offense" style="grid-column:5;grid-row:1"><small>Tier 5</small><strong>Ravager</strong></article>
+<article class="class-node class-node--warrior-offense" style="grid-column:6;grid-row:1"><small>Tier 6</small><strong>Reaver</strong></article>
+<article class="class-node class-node--final class-node--warrior-offense" style="grid-column:7;grid-row:1"><small>Tier 7</small><strong>Annihilator</strong></article>
+<article class="class-node class-node--warrior-defense" style="grid-column:2;grid-row:2"><small>Tier 2</small><strong>Knight</strong></article>
+<article class="class-node class-node--warrior-defense" style="grid-column:3;grid-row:2"><small>Tier 3</small><strong>Paladin</strong></article>
+<article class="class-node class-node--featured class-node--warrior-defense" style="grid-column:4;grid-row:2"><small>Tier 4</small><strong>Guardian</strong></article>
+<article class="class-node class-node--warrior-defense" style="grid-column:5;grid-row:2"><small>Tier 5</small><strong>Templar</strong></article>
+<article class="class-node class-node--warrior-defense" style="grid-column:6;grid-row:2"><small>Tier 6</small><strong>Empyrean</strong></article>
+<article class="class-node class-node--final class-node--warrior-defense" style="grid-column:7;grid-row:2"><small>Tier 7</small><strong>Seraph</strong></article>
+</div>
+<div class="family-separator"><span>Mage</span></div>
+<div class="tree-family tree-family--mage">
+<article class="class-node class-node--base class-node--mage-base" style="grid-column:1;grid-row:1 / span 2">
+<small>Tier 1</small><strong>Mage</strong>
+</article>
+<article class="class-node class-node--mage-damage" style="grid-column:2;grid-row:1"><small>Tier 2</small><strong>Sorcerer</strong></article>
+<article class="class-node class-node--mage-damage" style="grid-column:3;grid-row:1"><small>Tier 3</small><strong>Archmage</strong></article>
+<article class="class-node class-node--featured class-node--mage-damage" style="grid-column:4;grid-row:1"><small>Tier 4</small><strong>Destroyer</strong></article>
+<article class="class-node class-node--mage-damage" style="grid-column:5;grid-row:1"><small>Tier 5</small><strong>Magister</strong></article>
+<article class="class-node class-node--mage-damage" style="grid-column:6;grid-row:1"><small>Tier 6</small><strong>Cataclyst</strong></article>
+<article class="class-node class-node--final class-node--mage-damage" style="grid-column:7;grid-row:1"><small>Tier 7</small><strong>Voidcaller</strong></article>
+<article class="class-node class-node--mage-support" style="grid-column:2;grid-row:2"><small>Tier 2</small><strong>Sage</strong></article>
+<article class="class-node class-node--mage-support" style="grid-column:3;grid-row:2"><small>Tier 3</small><strong>Arcanist</strong></article>
+<article class="class-node class-node--featured class-node--mage-support" style="grid-column:4;grid-row:2"><small>Tier 4</small><strong>Dominator</strong></article>
+<article class="class-node class-node--mage-support" style="grid-column:5;grid-row:2"><small>Tier 5</small><strong>Prophet</strong></article>
+<article class="class-node class-node--mage-support" style="grid-column:6;grid-row:2"><small>Tier 6</small><strong>Oracle</strong></article>
+<article class="class-node class-node--final class-node--mage-support" style="grid-column:7;grid-row:2"><small>Tier 7</small><strong>Ascendant</strong></article>
+</div>
+</div>
+</section>
+<section class="classes-notes">
+<article class="note-card">
+<span class="section-kicker">Ramos Warrior</span>
+<h3>Ofensivo e defensivo</h3>
+<p>Duelist inicia a rota ofensiva; Knight inicia a rota defensiva.</p>
+</article>
+<article class="note-card">
+<span class="section-kicker">Ramos Mage</span>
+<h3>Dano e summon/controlo</h3>
+<p>Sorcerer inicia a rota de dano; Sage inicia a rota de summon e controlo.</p>
+</article>
+</section>
+</main>
+<script src="script.js"></script>
+<script src="experience.js"></script>
+<script src="theme-light.js"></script>
+<script defer="True" src="i18n.js"></script></body>
+</html>

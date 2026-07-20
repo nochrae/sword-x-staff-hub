@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discussão — Sword x Staff Hub</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme-light.css">
+  <link rel="stylesheet" href="i18n.css">
+  <link rel="stylesheet" href="discussion.css">
+  <style>body.discussion-page{opacity:1!important;transform:none!important;filter:none!important}</style>
+</head>
+<body class="discussion-page page-ready">
+  <div class="background-glow background-glow--one"></div>
+  <div class="background-glow background-glow--two"></div>
+  <header class="site-header">
+    <a aria-label="Página inicial" class="brand" href="index.html">
+      <span class="brand__mark"><img alt="Logo Sword x Staff Hub" src="assets/sword-staff-logo.png"></span>
+      <span class="brand__text"><strong>Sword x Staff Hub</strong><small>Community guide</small></span>
+    </a>
+    <button aria-expanded="false" aria-label="Abrir menu" class="menu-button" id="menuButton">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="Navegação principal" class="main-nav" id="mainNav">
+      <a href="index.html">Início</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="classes.html">Classes</a>
+      <a href="tierlist.html">Tier List</a>
+      <a href="guides.html">Guias</a>
+      <a href="lore.html">Lore</a>
+      <a href="codex.html">Codex</a>
+      <a class="active" href="discussion.html">Discussão</a>
+      <a href="codes.html">Códigos</a>
+    </nav>
+  </header>
+
+  <main class="discussion-shell">
+    <section class="discussion-hero ornate-panel">
+      <div>
+        <p class="eyebrow" data-en="Community board" data-pt="Fórum da comunidade">Fórum da comunidade</p>
+        <h1 data-en="Discuss, compare and build together" data-pt="Discute, compara e evolui com a comunidade">Discute, compara e evolui com a comunidade</h1>
+        <p data-en="Share builds, questions, discoveries and progression notes with players from Misty Isle." data-pt="Partilha builds, dúvidas, descobertas e notas de progressão com jogadores do servidor Misty Isle.">Partilha builds, dúvidas, descobertas e notas de progressão com jogadores do servidor Misty Isle.</p>
+      </div>
+      <div class="discussion-hero__stats">
+        <span><strong id="postCount">0</strong><small data-en="Posts" data-pt="Publicações">Publicações</small></span>
+        <span><strong id="commentCount">0</strong><small data-en="Comments" data-pt="Comentários">Comentários</small></span>
+      </div>
+    </section>
+
+    <section class="discussion-toolbar">
+      <div class="discussion-filters" role="tablist">
+        <button class="is-active" data-filter="all" data-en="All" data-pt="Tudo">Tudo</button>
+        <button data-filter="builds" data-en="Builds" data-pt="Builds">Builds</button>
+        <button data-filter="questions" data-en="Questions" data-pt="Dúvidas">Dúvidas</button>
+        <button data-filter="progression" data-en="Progression" data-pt="Progressão">Progressão</button>
+        <button data-filter="discoveries" data-en="Discoveries" data-pt="Descobertas">Descobertas</button>
+      </div>
+      <button class="discussion-primary" id="openComposer" data-en="Create post" data-pt="Criar publicação">Criar publicação</button>
+    </section>
+
+    <section class="discussion-login-note" id="loginNote" hidden>
+      <span data-en="Create or open your community profile to post and comment." data-pt="Cria ou abre o teu perfil comunitário para publicar e comentar.">Cria ou abre o teu perfil comunitário para publicar e comentar.</span>
+      <a href="account.html" data-en="Open profile" data-pt="Abrir perfil">Abrir perfil</a>
+    </section>
+
+    <section class="composer-panel ornate-panel" id="composerPanel" hidden>
+      <div class="composer-panel__head">
+        <div>
+          <p class="eyebrow" data-en="New discussion" data-pt="Nova discussão">Nova discussão</p>
+          <h2 data-en="Create a post" data-pt="Criar publicação">Criar publicação</h2>
+        </div>
+        <button class="icon-close" id="closeComposer" aria-label="Close">×</button>
+      </div>
+      <label>
+        <span data-en="Category" data-pt="Categoria">Categoria</span>
+        <select id="postCategory">
+          <option value="builds" data-en="Builds" data-pt="Builds">Builds</option>
+          <option value="questions" data-en="Questions" data-pt="Dúvidas">Dúvidas</option>
+          <option value="progression" data-en="Progression" data-pt="Progressão">Progressão</option>
+          <option value="discoveries" data-en="Discoveries" data-pt="Descobertas">Descobertas</option>
+        </select>
+      </label>
+      <label>
+        <span data-en="Title" data-pt="Título">Título</span>
+        <input id="postTitle" maxlength="100" placeholder="Ex.: Arcanist build for Loong Haven">
+      </label>
+      <label>
+        <span data-en="Post" data-pt="Publicação">Publicação</span>
+        <textarea id="postBody" maxlength="2000" rows="7" placeholder="Partilha detalhes, contexto e resultados..."></textarea>
+      </label>
+      <div class="composer-panel__footer">
+        <small id="composerFeedback"></small>
+        <button class="discussion-primary" id="publishPost" data-en="Publish post" data-pt="Publicar">Publicar</button>
+      </div>
+    </section>
+
+    <section class="discussion-layout">
+      <div class="discussion-feed" id="discussionFeed"></div>
+      <aside class="discussion-sidebar">
+        <section class="sidebar-card">
+          <p class="eyebrow" data-en="Your community identity" data-pt="A tua identidade comunitária">A tua identidade comunitária</p>
+          <div id="sidebarProfile"></div>
+        </section>
+        <section class="sidebar-card">
+          <p class="eyebrow" data-en="Board guidelines" data-pt="Regras da comunidade">Regras da comunidade</p>
+          <ul>
+            <li data-en="Keep posts useful and on topic." data-pt="Mantém as publicações úteis e dentro do tema.">Mantém as publicações úteis e dentro do tema.</li>
+            <li data-en="Do not share game passwords or private account data." data-pt="Não partilhes palavras-passe do jogo nem dados privados da conta.">Não partilhes palavras-passe do jogo nem dados privados da conta.</li>
+            <li data-en="Disagree with ideas, not with people." data-pt="Discorda das ideias, não das pessoas.">Discorda das ideias, não das pessoas.</li>
+          </ul>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><strong>Sword x Staff Hub</strong><p data-en="Unofficial community project." data-pt="Projeto comunitário não oficial.">Projeto comunitário não oficial.</p></div>
+    <p data-en="Community discussions are stored locally in this prototype." data-pt="As discussões ficam guardadas localmente neste protótipo.">As discussões ficam guardadas localmente neste protótipo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="experience.js"></script>
+  <script src="theme-light.js"></script>
+  <script src="discussion.js"></script>
+  <script defer src="i18n.js"></script>
+</body>
+</html>

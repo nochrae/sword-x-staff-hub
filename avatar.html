@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose Avatar · Sword x Staff Hub</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="avatar.css">
+</head>
+<body class="avatar-page">
+  <div class="avatar-language" aria-label="Language selector">
+    <button type="button" data-lang="en" class="is-active">US</button>
+    <button type="button" data-lang="pt">PT</button>
+  </div>
+
+  <header class="avatar-header">
+    <a class="avatar-brand" href="index.html">
+      <img src="assets/sword-staff-logo.png" alt="Sword x Staff Hub">
+      <span><strong>Sword x Staff Hub</strong><small data-en="Community guide" data-pt="Guia comunitário">Community guide</small></span>
+    </a>
+    <a class="avatar-back" href="account.html" data-en="Back to profile" data-pt="Voltar ao perfil">Back to profile</a>
+  </header>
+
+  <main class="avatar-main">
+    <section class="avatar-shell">
+      <div class="avatar-intro">
+        <span class="avatar-symbol">✦</span>
+        <span class="avatar-kicker" data-en="Profile identity" data-pt="Identidade do perfil">Profile identity</span>
+        <h1 data-en="Choose your avatar" data-pt="Escolhe o teu avatar">Choose your avatar</h1>
+        <p data-en="Select an icon and animated border for your community profile." data-pt="Escolhe um ícone e uma borda animada para o teu perfil comunitário.">Select an icon and animated border for your community profile.</p>
+      </div>
+
+      <div class="avatar-tabs" role="tablist">
+        <button class="avatar-tab is-active" type="button" data-tab="characters" data-en="Characters" data-pt="Personagens">Characters</button>
+        <button class="avatar-tab" type="button" data-tab="legends" data-en="Legends & emblems" data-pt="Lendas e emblemas">Legends & emblems</button>
+      </div>
+
+      <section class="avatar-grid is-active" data-panel="characters">
+        <button class="avatar-option" type="button" data-avatar="akane" data-theme="akane">
+          <span class="avatar-orbit avatar-orbit--akane"><span class="avatar-image"><img src="assets/lore/akane.png" alt="Akane"></span></span>
+          <strong>Akane</strong><small data-en="Forest guide" data-pt="Guia da floresta">Forest guide</small>
+        </button>
+        <button class="avatar-option" type="button" data-avatar="merchant" data-theme="merchant">
+          <span class="avatar-orbit avatar-orbit--merchant"><span class="avatar-image"><img src="assets/lore/mysterious-merchant.png" alt="Mysterious Merchant"></span></span>
+          <strong data-en="Mysterious Merchant" data-pt="Mercador Misterioso">Mysterious Merchant</strong><small data-en="Veiled wanderer" data-pt="Viajante encoberto">Veiled wanderer</small>
+        </button>
+      </section>
+
+      <section class="avatar-grid" data-panel="legends">
+        <button class="avatar-option" type="button" data-avatar="loong" data-theme="loong">
+          <span class="avatar-orbit avatar-orbit--loong"><span class="avatar-image"><img src="assets/lore/primordial-loong.png" alt="Primordial Loong"></span></span>
+          <strong>Primordial Loong</strong><small data-en="Ancient legend" data-pt="Lenda ancestral">Ancient legend</small>
+        </button>
+        <button class="avatar-option" type="button" data-avatar="griffin" data-theme="griffin">
+          <span class="avatar-orbit avatar-orbit--griffin"><span class="avatar-image"><img src="assets/lore/storm-griffin.png" alt="Storm Griffin"></span></span>
+          <strong>Storm Griffin</strong><small data-en="Guardian of the winds" data-pt="Guardião dos ventos">Guardian of the winds</small>
+        </button>
+        <button class="avatar-option" type="button" data-avatar="crest" data-theme="crest">
+          <span class="avatar-orbit avatar-orbit--crest"><span class="avatar-image avatar-image--crest"><img src="assets/sword-staff-logo.png" alt="Sword x Staff Crest"></span></span>
+          <strong data-en="Hub Crest" data-pt="Brasão do Hub">Hub Crest</strong><small data-en="Community emblem" data-pt="Emblema comunitário">Community emblem</small>
+        </button>
+        <button class="avatar-option" type="button" data-avatar="misty" data-theme="misty">
+          <span class="avatar-orbit avatar-orbit--misty"><span class="avatar-image avatar-image--misty"><img src="assets/lore/floating-island-art.png" alt="Misty Isle"></span></span>
+          <strong>Misty Isle</strong><small data-en="Server emblem" data-pt="Emblema do servidor">Server emblem</small>
+        </button>
+      </section>
+
+      <div class="avatar-preview-panel">
+        <div>
+          <span class="avatar-kicker" data-en="Selected avatar" data-pt="Avatar selecionado">Selected avatar</span>
+          <h2 id="selectedName">Akane</h2>
+          <p data-en="The animated border will appear on your community profile card." data-pt="A borda animada aparecerá no cartão do teu perfil comunitário.">The animated border will appear on your community profile card.</p>
+        </div>
+        <div class="avatar-preview" id="avatarPreview"></div>
+      </div>
+
+      <div class="avatar-actions">
+        <a href="account.html" class="avatar-secondary" data-en="Cancel" data-pt="Cancelar">Cancel</a>
+        <button type="button" class="avatar-primary" id="saveAvatar" data-en="Save avatar" data-pt="Guardar avatar">Save avatar</button>
+      </div>
+      <p class="avatar-feedback" id="avatarFeedback" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="avatar-footer"><strong>Sword x Staff Hub</strong><span data-en="Unofficial community project." data-pt="Projeto comunitário não oficial.">Unofficial community project.</span></footer>
+  <script src="avatar.js"></script>
+</body>
+</html>

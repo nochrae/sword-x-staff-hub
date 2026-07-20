@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Community Account · Sword x Staff Hub</title>
+<link href="assets/favicon.png" rel="icon" type="image/png"/>
+<link href="account.css" rel="stylesheet"/>
+</head>
+<body class="account-page">
+<div aria-label="Language selector" class="account-language">
+<button class="is-active" data-lang="en" type="button">US</button>
+<button data-lang="pt" type="button">PT</button>
+</div>
+<header class="account-header">
+<a class="account-brand" href="index.html">
+<img alt="Sword x Staff Hub" src="assets/sword-staff-logo.png"/>
+<span><strong>Sword x Staff Hub</strong><small data-en="Community guide" data-pt="Guia comunitário">Community guide</small></span>
+</a>
+<a class="account-back" data-en="Back to home" data-pt="Voltar ao início" href="index.html">Back to home</a>
+</header>
+<main class="account-main">
+<section class="account-auth">
+<div class="account-auth__intro">
+<span class="account-symbol">✦</span>
+<span class="account-kicker" data-en="Community account" data-pt="Conta comunitária">Community account</span>
+<h1 data-en="Build your Sword x Staff profile" data-pt="Cria o teu perfil de Sword x Staff">Build your Sword x Staff profile</h1>
+<p data-en="Create a manual character profile, track your progression and test upgrade priorities without connecting your game account." data-pt="Cria manualmente o perfil da tua personagem, acompanha a progressão e testa prioridades de melhoria sem ligares a tua conta do jogo.">Create a manual character profile, track your progression and test upgrade priorities without connecting your game account.</p>
+<div class="account-trust" data-en="Community profile · Manual data only · Never enter your game password" data-pt="Perfil comunitário · Apenas dados manuais · Nunca introduzas a palavra-passe do jogo">Community profile · Manual data only · Never enter your game password</div>
+</div>
+<div class="account-auth__panel" id="authPanel">
+<div class="account-tabs">
+<button class="account-tab is-active" data-en="Log in" data-mode="login" data-pt="Entrar" type="button">Log in</button>
+<button class="account-tab" data-en="Register" data-mode="register" data-pt="Registar" type="button">Register</button>
+</div>
+<h2 data-en="Welcome back" data-pt="Bem-vindo de volta" id="authTitle">Welcome back</h2>
+<p data-en="Open the community profile saved in this browser." data-pt="Abre o perfil comunitário guardado neste navegador." id="authDescription">Open the community profile saved in this browser.</p>
+<label>
+<span data-en="Username" data-pt="Nome de utilizador">Username</span>
+<input autocomplete="username" id="loginName" maxlength="30" placeholder=""/>
+</label>
+<button class="account-primary" data-en="Open my profile" data-pt="Abrir o meu perfil" id="loginButton" type="button">Open my profile</button>
+<p aria-live="polite" class="account-feedback" id="authFeedback"></p>
+</div>
+</section>
+<section class="account-dashboard" hidden="" id="accountDashboard">
+<div class="account-grid">
+<section class="account-panel">
+<span class="account-kicker" data-en="My character" data-pt="A minha personagem">My character</span>
+<h2 data-en="Character profile" data-pt="Perfil da personagem">Character profile</h2>
+<div class="account-fields">
+<label><span data-en="Character name" data-pt="Nome da personagem">Character name</span><input id="characterName" placeholder="Chira"/></label>
+<label><span data-en="Server" data-pt="Servidor">Server</span><input id="serverName" value="Misty Isle"/></label>
+<label><span data-en="Class" data-pt="Classe">Class</span><select id="className"><option data-en="Warrior" data-pt="Warrior">Warrior</option><option data-en="Duelist" data-pt="Duelist">Duelist</option><option data-en="Knight" data-pt="Knight">Knight</option><option data-en="Berserker" data-pt="Berserker">Berserker</option><option data-en="Paladin" data-pt="Paladin">Paladin</option><option data-en="Conqueror" data-pt="Conqueror">Conqueror</option><option data-en="Guardian" data-pt="Guardian">Guardian</option><option data-en="Mage" data-pt="Mage">Mage</option><option data-en="Sorcerer" data-pt="Sorcerer">Sorcerer</option><option data-en="Sage" data-pt="Sage">Sage</option><option data-en="Archmage" data-pt="Archmage">Archmage</option><option data-en="Arcanist" data-pt="Arcanist" selected="">Arcanist</option><option data-en="Destroyer" data-pt="Destroyer">Destroyer</option><option data-en="Dominator" data-pt="Dominator">Dominator</option></select></label>
+<label><span data-en="Total level" data-pt="Nível total">Total level</span><input id="totalLevel" min="1" type="number" value="125"/></label>
+<label><span data-en="Power" data-pt="Poder">Power</span><input id="powerValue" min="0" type="number" value="4470000"/></label>
+<label><span data-en="Current kingdom" data-pt="Reino atual">Current kingdom</span><select id="kingdomName"><option data-en="Verdantglade" data-pt="Verdantglade">Verdantglade</option><option data-en="Cinder Ridge" data-pt="Cinder Ridge">Cinder Ridge</option><option data-en="Aqualis" data-pt="Aqualis">Aqualis</option><option data-en="Loong Haven" data-pt="Loong Haven" selected="">Loong Haven</option><option data-en="Aethyris" data-pt="Aethyris">Aethyris</option><option data-en="Hapadi" data-pt="Hapadi">Hapadi</option></select></label>
+<label><span data-en="Main goal" data-pt="Objetivo principal">Main goal</span><select id="mainGoal"><option data-en="PvE" data-pt="PvE">PvE</option><option data-en="PvP" data-pt="PvP">PvP</option><option data-en="Dragon &amp; Chaos" data-pt="Dragon &amp; Chaos">Dragon &amp; Chaos</option><option data-en="4v4" data-pt="4v4">4v4</option><option data-en="Maximum power" data-pt="Poder máximo">Maximum power</option></select></label>
+<label><span data-en="Progression style" data-pt="Estilo de progressão">Progression style</span><select id="budgetMode"><option data-en="Efficient" data-pt="Eficiente">Efficient</option><option data-en="Competitive" data-pt="Competitivo">Competitive</option><option data-en="Maximum power" data-pt="Poder máximo">Maximum power</option></select></label>
+</div>
+<div class="account-character-actions">
+<button class="account-primary" data-en="Save character" data-pt="Guardar personagem" id="saveCharacter" type="button">Save character</button>
+<button class="account-secondary account-edit" data-en="Edit" data-pt="Editar" disabled="" id="editCharacter" type="button">Edit</button>
+</div>
+<p aria-live="polite" class="account-feedback" id="saveFeedback"></p>
+</section>
+<section class="account-panel account-preview">
+<span class="account-kicker" data-en="Profile card" data-pt="Cartão de perfil">Profile card</span>
+<div class="account-profile-card">
+<a aria-label="Edit avatar" class="account-avatar" href="avatar.html" id="profileAvatar"><span class="account-avatar__fallback">A</span><span class="account-avatar__edit" data-en="Edit" data-pt="Editar">Edit</span></a>
+<div><h2 data-en="Unnamed character" data-pt="Personagem sem nome" id="profileName">Unnamed character</h2><p id="profileMeta">Arcanist · Lv. 125</p><span data-en="Misty Isle Server" data-pt="Servidor Misty Isle" id="profileServer">Misty Isle Server</span></div>
+<strong id="profilePower">4.47M</strong>
+</div>
+<div class="account-readiness">
+<div><span data-en="Kingdom readiness" data-pt="Preparação para o reino">Kingdom readiness</span><strong id="readinessScore">0%</strong></div>
+<div class="account-track"><i id="readinessFill"></i></div>
+<dl>
+<div><dt data-en="Power status" data-pt="Estado do poder">Power status</dt><dd id="powerStatus">—</dd></div>
+<div><dt data-en="Upgrade priority" data-pt="Prioridade de melhoria">Upgrade priority</dt><dd id="upgradePriority">—</dd></div>
+<div><dt data-en="Competitive focus" data-pt="Foco competitivo">Competitive focus</dt><dd id="competitiveFocus">—</dd></div>
+<div><dt data-en="Next action" data-pt="Próxima ação">Next action</dt><dd id="nextAction">—</dd></div>
+</dl>
+</div>
+</section>
+</div>
+<div class="account-dashboard__bar account-dashboard__bar--bottom">
+<div><span data-en="Signed in as" data-pt="Sessão iniciada como">Signed in as</span><strong id="signedInName">Player</strong></div>
+<div class="account-session-actions">
+<button class="account-secondary" data-en="Log out" data-pt="Terminar sessão" id="logoutButton" type="button">Log out</button>
+<button class="account-danger" data-en="Delete account" data-pt="Eliminar conta" id="deleteAccountButton" type="button">Delete account</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="account-footer">
+<strong>Sword x Staff Hub</strong>
+<span data-en="Unofficial community project." data-pt="Projeto comunitário não oficial.">Unofficial community project.</span>
+</footer>
+<script src="account.js"></script>
+</body>
+</html>
