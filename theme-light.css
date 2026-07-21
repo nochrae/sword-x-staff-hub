@@ -2979,3 +2979,476 @@ body::before {
   .visual-hub--ornate .visual-feature,
   .visual-hub--ornate .visual-feature--wide { min-height: 430px; grid-column: auto; }
 }
+
+/* V74 — mobile layout rescue: header, hero, roadmap, cards and widgets */
+@media (max-width: 760px) {
+  :root {
+    --mobile-header-height: 74px;
+    --mobile-floating-top: 88px;
+  }
+
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Fixed header stays clean and interactive. */
+  .site-header,
+  body:has(.hero--illustrated) .site-header {
+    top: 8px !important;
+    width: calc(100% - 16px) !important;
+    min-height: var(--mobile-header-height);
+    padding: 12px 14px !important;
+    border-radius: 22px !important;
+    align-items: center !important;
+    gap: 10px;
+  }
+
+  .brand {
+    min-width: 0;
+    flex: 1 1 auto;
+    gap: 10px;
+  }
+
+  .brand__mark {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+  }
+
+  .brand__mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .brand__text {
+    display: grid !important;
+    min-width: 0;
+  }
+
+  .brand__text strong {
+    max-width: 145px;
+    overflow: hidden;
+    font-size: 12px !important;
+    line-height: 1.1;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .brand__text small {
+    font-size: 10px !important;
+    line-height: 1.1;
+  }
+
+  .menu-button {
+    display: block !important;
+    flex: 0 0 auto;
+    margin-left: auto;
+    padding: 6px;
+    border-radius: 12px;
+    background: rgba(248, 250, 252, .78);
+  }
+
+  .main-nav {
+    top: calc(100% + 10px) !important;
+    right: 0 !important;
+    left: 0 !important;
+    padding: 12px !important;
+    border-radius: 18px !important;
+    background: rgba(255,255,255,.97) !important;
+    box-shadow: 0 18px 44px rgba(28,43,61,.16) !important;
+    max-height: min(70vh, 540px);
+    overflow-y: auto;
+  }
+
+  .main-nav a {
+    padding: 13px 12px !important;
+    border-radius: 12px;
+  }
+
+  .main-nav a.active::after {
+    bottom: 6px !important;
+  }
+
+  /* Floating controls move below the header instead of overlapping it. */
+  body:not(.account-page):not(.avatar-page) .language-switcher,
+  body:not(.account-page):not(.avatar-page) .account-shortcut {
+    top: var(--mobile-floating-top) !important;
+    bottom: auto !important;
+  }
+
+  body:not(.account-page):not(.avatar-page) .language-switcher {
+    left: 12px !important;
+    padding: 5px !important;
+    border-radius: 18px !important;
+  }
+
+  body:not(.account-page):not(.avatar-page) .language-switcher button {
+    width: 34px;
+    height: 30px;
+    font-size: 18px;
+  }
+
+  body:not(.account-page):not(.avatar-page) .account-shortcut {
+    right: 12px !important;
+    max-width: calc(100vw - 170px);
+    min-height: 38px;
+    padding: 4px 12px !important;
+    border-radius: 18px !important;
+    font-size: 11px !important;
+  }
+
+  body:not(.account-page):not(.avatar-page) .account-shortcut:has(.account-shortcut__avatar) {
+    gap: 7px;
+    padding: 4px 10px 4px 5px !important;
+  }
+
+  body:not(:has(.hero--illustrated)) {
+    padding-top: 132px !important;
+  }
+
+  body:has(.hero--illustrated) .hero--illustrated {
+    min-height: auto !important;
+    padding: 190px 16px 28px !important;
+  }
+
+  .hero--illustrated .top-countdowns {
+    width: 100% !important;
+    margin-bottom: 18px !important;
+  }
+
+  .hero--illustrated .countdown-panel {
+    padding: 14px 14px 12px !important;
+    border-radius: 24px !important;
+  }
+
+  .hero--illustrated .countdown-panel__label {
+    justify-content: center;
+    text-align: center;
+    font-size: 12px;
+  }
+
+  .hero--illustrated .season-countdown {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .hero--illustrated .season-countdown div {
+    min-width: 0;
+    padding: 10px 8px !important;
+  }
+
+  .hero--illustrated .season-countdown strong {
+    font-size: 26px !important;
+  }
+
+  .hero--illustrated .season-countdown span {
+    font-size: 11px !important;
+  }
+
+  .hero--illustrated .hero__eyebrow {
+    margin-top: 4px;
+  }
+
+  .hero--illustrated h1 {
+    max-width: 100%;
+    margin: 18px 0 14px !important;
+    font-size: clamp(34px, 11vw, 62px) !important;
+    line-height: .94;
+    letter-spacing: -1.5px !important;
+  }
+
+  .hero--illustrated .hero__lead {
+    max-width: 100%;
+    font-size: 15px !important;
+    line-height: 1.55;
+  }
+
+  .hero__actions {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .hero__actions .button {
+    width: 100%;
+    min-height: 56px;
+    font-size: 14px;
+  }
+
+  .hero-art {
+    display: none !important;
+  }
+
+  .hero--illustrated .server-progress {
+    width: 100% !important;
+    margin-top: 24px !important;
+    padding: 18px 14px 16px !important;
+    border-radius: 28px !important;
+    overflow: hidden;
+  }
+
+  .server-progress--sxs .server-progress__top {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 10px;
+  }
+
+  .server-progress--sxs .server-progress__top strong {
+    font-size: clamp(18px, 7vw, 28px);
+  }
+
+  .server-progress--sxs .server-progress__value {
+    white-space: normal;
+    font-size: 15px !important;
+  }
+
+  .sxs-roadmap {
+    margin-top: 22px;
+    padding: 0 4px 10px;
+    overflow-x: auto;
+    overflow-y: visible;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+  }
+
+  .sxs-roadmap__line {
+    top: 27px;
+    left: 58px;
+    right: 58px;
+    min-width: 640px;
+  }
+
+  .sxs-roadmap__nodes {
+    width: max-content;
+    min-width: 640px;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(92px, 1fr);
+    grid-template-columns: none;
+    gap: 14px;
+    padding-inline: 10px;
+  }
+
+  .sxs-roadmap__node {
+    width: 92px;
+    scroll-snap-align: center;
+  }
+
+  .sxs-roadmap__icon {
+    width: 56px;
+    height: 56px;
+    font-size: 21px;
+    border-width: 4px;
+  }
+
+  .sxs-roadmap__node strong {
+    margin-top: 12px;
+    font-size: 12px;
+    white-space: normal;
+    line-height: 1.15;
+  }
+
+  .sxs-roadmap__node small {
+    margin-top: 6px;
+    font-size: 7px;
+    line-height: 1.3;
+  }
+
+  .sxs-roadmap__node small::before,
+  .sxs-roadmap__node small::after {
+    width: 10px;
+    margin: 0 4px 3px;
+  }
+
+  .sxs-roadmap__node--featured .sxs-roadmap__icon {
+    width: 68px;
+    height: 68px;
+    margin-top: -5px;
+    box-shadow:
+      0 0 0 6px rgba(137,103,220,.10),
+      0 0 0 12px rgba(137,103,220,.05),
+      0 8px 18px rgba(94,70,169,.20),
+      0 0 0 2px currentColor;
+  }
+
+  .sxs-roadmap__node--featured strong {
+    font-size: 15px;
+  }
+
+  /* Destination cards get more breathing room and no overlap. */
+  .destination-section {
+    margin-top: 24px !important;
+    padding-inline: 12px !important;
+  }
+
+  .destination-heading {
+    padding: 22px 16px !important;
+  }
+
+  .destination-heading__divider {
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  .portal-grid--hierarchy .portal-card,
+  .portal-card--timeline,
+  .portal-card--classes,
+  .portal-card--tier {
+    min-height: auto !important;
+    padding: 86px 18px 22px !important;
+  }
+
+  .portal-grid--hierarchy .portal-card__icon {
+    top: 16px;
+    left: 16px;
+  }
+
+  .portal-card--timeline h3 {
+    font-size: clamp(28px, 10vw, 40px) !important;
+    line-height: 1.02;
+  }
+
+  .portal-card--classes h3,
+  .portal-card--tier h3,
+  .portal-grid--hierarchy .portal-card h3 {
+    font-size: 24px !important;
+  }
+
+  .portal-grid--hierarchy .portal-card p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .portal-card__watermark,
+  .portal-card__watermark--timeline {
+    right: 18px;
+    bottom: 16px;
+    font-size: 82px;
+    opacity: .16 !important;
+  }
+
+  .portal-card__arrow,
+  .portal-card--timeline .portal-card__arrow,
+  .portal-stack .portal-card__arrow {
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  .portal-stack {
+    gap: 12px;
+  }
+
+  .portal-stack .portal-card {
+    min-height: 88px !important;
+    padding: 14px 12px !important;
+  }
+
+  /* Featured visual cards become shorter and cleaner on phones. */
+  .visual-hub--ornate {
+    width: calc(100% - 18px) !important;
+    margin: 34px auto 32px !important;
+    padding: 10px !important;
+    border-radius: 24px !important;
+  }
+
+  .visual-hub__header {
+    padding: 26px 14px 18px !important;
+  }
+
+  .visual-hub__title-row h2 {
+    font-size: clamp(30px, 10vw, 42px) !important;
+  }
+
+  .visual-hub__title-row p {
+    font-size: 14px;
+  }
+
+  .visual-hub__divider {
+    width: 100%;
+  }
+
+  .visual-hub--ornate .visual-feature,
+  .visual-hub--ornate .visual-feature--wide {
+    min-height: 320px !important;
+    border-radius: 24px !important;
+  }
+
+  .visual-hub--ornate .visual-feature:not(.visual-feature--wide) img {
+    padding-top: 12px !important;
+    object-position: center 28% !important;
+  }
+
+  .visual-hub--ornate .visual-feature > div {
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+  }
+
+  .visual-hub--ornate .visual-feature h3 {
+    font-size: 22px !important;
+  }
+
+  .visual-hub--ornate .visual-feature p {
+    font-size: 13px !important;
+    line-height: 1.4;
+  }
+
+  .visual-feature__badge {
+    top: 16px !important;
+    left: 16px !important;
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 16px !important;
+  }
+
+  /* Reset widget becomes smaller and less intrusive. */
+  .global-reset-widget {
+    right: 10px !important;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px)) !important;
+    min-width: 122px !important;
+    padding: 7px 9px !important;
+    gap: 6px !important;
+    border-radius: 16px !important;
+    opacity: .96;
+  }
+
+  .global-reset-widget__label,
+  .global-reset-widget__meta {
+    font-size: 8px !important;
+  }
+
+  .global-reset-widget__time {
+    font-size: 14px !important;
+  }
+
+  body:has(.hero--illustrated) .site-footer {
+    width: calc(100% - 18px) !important;
+    margin-top: 22px !important;
+    border-radius: 20px 20px 0 0 !important;
+  }
+}
+
+@media (max-width: 420px) {
+  .brand__text strong {
+    max-width: 128px;
+  }
+
+  body:not(.account-page):not(.avatar-page) .account-shortcut {
+    max-width: calc(100vw - 186px);
+    font-size: 10px !important;
+  }
+
+  .hero--illustrated h1 {
+    font-size: clamp(30px, 10.5vw, 48px) !important;
+  }
+
+  .hero--illustrated .season-countdown strong {
+    font-size: 22px !important;
+  }
+
+  .global-reset-widget {
+    min-width: 116px !important;
+  }
+}

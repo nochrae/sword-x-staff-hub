@@ -63,3 +63,12 @@
 .account-shortcut__name{display:block;max-width:120px;overflow:hidden;text-overflow:ellipsis}
 @keyframes account-avatar-ring{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.account-shortcut__avatar::before{animation:none!important}}
+
+/* V74 — mobile placement for language and account floating controls */
+@media (max-width:760px){
+  body:not(.account-page):not(.avatar-page) .language-switcher,
+  body:not(.account-page):not(.avatar-page) .account-shortcut{
+    position:fixed;
+    z-index:10040;
+  }
+}
