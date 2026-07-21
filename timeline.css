@@ -940,3 +940,220 @@
     flex: 1;
   }
 }
+
+/* V77 — merge “You are here” into a checkpoint when both share the same day */
+.timeline-entry.is-current-checkpoint .timeline-entry__node {
+  border-color: #76d5ad;
+  box-shadow:
+    0 0 0 5px rgba(97,215,163,.16),
+    0 0 22px rgba(97,215,163,.72);
+}
+
+.timeline-entry.is-current-checkpoint .timeline-entry__card {
+  border-color: rgba(97,215,163,.38);
+}
+
+.timeline-entry__current-position {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr);
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 16px 18px;
+  border: 1px solid rgba(97,215,163,.34);
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(97,215,163,.10), rgba(255,255,255,.52));
+}
+
+.timeline-entry__current-dot {
+  width: 12px;
+  height: 12px;
+  border: 3px solid #14201c;
+  border-radius: 50%;
+  background: #61d7a3;
+  box-shadow: 0 0 0 5px rgba(97,215,163,.15), 0 0 16px rgba(97,215,163,.72);
+}
+
+.timeline-entry__current-position strong {
+  display: block;
+  color: #4f9c7e;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.timeline-entry__current-position p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width:680px) {
+  .timeline-entry__current-position {
+    align-items: start;
+    padding: 14px;
+  }
+}
+
+/* V82 — provisional season milestones with unknown dates */
+.timeline-entry--unknown {
+  opacity: .96;
+}
+.timeline-entry__node--unknown {
+  display: grid;
+  place-items: center;
+  color: #8c6dba;
+  border-color: rgba(140,109,186,.42) !important;
+  background: linear-gradient(145deg,#fff,#f1ebfb) !important;
+  font-family: "Cinzel", serif;
+  font-size: 20px;
+  font-weight: 800;
+}
+.timeline-entry__card--unknown {
+  border-style: dashed !important;
+  border-color: rgba(140,109,186,.34) !important;
+  background: linear-gradient(135deg,rgba(255,255,255,.92),rgba(245,240,251,.88)) !important;
+}
+.timeline-entry__card--unknown .event-item {
+  background: rgba(249,247,252,.92) !important;
+  border-style: dashed !important;
+}
+.timeline-entry__card--unknown .event-item > span,
+.timeline-entry__card--unknown .timeline-entry__date {
+  color: #8c6dba !important;
+}
+.timeline-entry__card--unknown .timeline-entry__estimate {
+  color: #795b9d;
+  border-color: rgba(140,109,186,.24);
+  background: rgba(140,109,186,.08);
+}
+@media (max-width:760px){
+  .timeline-entry__card--unknown{padding:18px 14px!important}
+}
+
+/* V83 — timeline region palette synchronized with the homepage roadmap */
+.region-verdantglade {
+  --region-accent: #79bd58;
+  --region-border: rgba(121,189,88,.34);
+  --region-bg: rgba(121,189,88,.12);
+  --region-wash: rgba(121,189,88,.08);
+}
+.region-cinder {
+  --region-accent: #d67c3d;
+  --region-border: rgba(214,124,61,.34);
+  --region-bg: rgba(214,124,61,.12);
+  --region-wash: rgba(214,124,61,.08);
+}
+.region-aqualis {
+  --region-accent: #559de2;
+  --region-border: rgba(85,157,226,.34);
+  --region-bg: rgba(85,157,226,.12);
+  --region-wash: rgba(85,157,226,.08);
+}
+.region-loong {
+  --region-accent: #7856cf;
+  --region-border: rgba(120,86,207,.34);
+  --region-bg: rgba(120,86,207,.12);
+  --region-wash: rgba(120,86,207,.08);
+}
+.region-aethyris {
+  --region-accent: #8297d5;
+  --region-border: rgba(130,151,213,.36);
+  --region-bg: rgba(130,151,213,.13);
+  --region-wash: rgba(130,151,213,.09);
+}
+.region-hapadi {
+  --region-accent: #ce9a35;
+  --region-border: rgba(206,154,53,.38);
+  --region-bg: rgba(206,154,53,.13);
+  --region-wash: rgba(206,154,53,.09);
+}
+.region-ignis {
+  --region-accent: #df6e69;
+  --region-border: rgba(223,110,105,.38);
+  --region-bg: rgba(223,110,105,.13);
+  --region-wash: rgba(223,110,105,.09);
+}
+
+.timeline-entry--unknown .timeline-entry__node {
+  color: var(--region-accent);
+  border-color: rgba(255,255,255,.96);
+  background: #fff;
+  box-shadow: 0 0 0 2px var(--region-accent), 0 8px 20px rgba(48,61,79,.14);
+}
+
+.timeline-entry--unknown .timeline-entry__card {
+  border: 1px solid var(--region-border) !important;
+  border-radius: 18px !important;
+  background:
+    linear-gradient(135deg, var(--region-bg), rgba(255,255,255,.92) 52%),
+    #fff !important;
+  box-shadow: 0 16px 38px rgba(66,80,99,.12) !important;
+}
+
+.timeline-entry--unknown .timeline-entry__card::before {
+  background: linear-gradient(180deg, var(--region-accent), transparent) !important;
+}
+
+.timeline-entry--unknown .entry-expand--static {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: inherit;
+}
+
+.timeline-entry--unknown .entry-expand__icon {
+  color: var(--region-accent);
+  border-color: var(--region-border);
+  background: var(--region-bg);
+}
+
+.timeline-entry--unknown .entry-expand strong,
+.timeline-entry--unknown .event-item__type {
+  color: var(--region-accent) !important;
+}
+
+.timeline-entry--unknown .estimate-badge {
+  color: var(--region-accent) !important;
+  border-color: var(--region-border) !important;
+  background: var(--region-bg) !important;
+}
+
+.timeline-entry--unknown .event-item {
+  border-color: var(--region-border) !important;
+  background: rgba(255,255,255,.72) !important;
+}
+
+.timeline-entry--unknown .event-item h3 {
+  color: #252c3b !important;
+}
+
+.timeline-entry--unknown .event-item p {
+  color: #707b8b !important;
+}
+
+.timeline-entry--unknown .event-grid--unknown {
+  grid-template-columns: 1fr;
+}
+
+/* V85 — unknown season starts use the same banner model as confirmed seasons */
+.season-heading--unknown {
+  border-color: var(--region-border) !important;
+  background:
+    linear-gradient(135deg, var(--region-bg), rgba(255,255,255,.90) 58%),
+    #fff !important;
+  box-shadow: 0 14px 34px rgba(66,80,99,.10) !important;
+}
+.season-heading--unknown span {
+  color: var(--region-accent) !important;
+}
+.season-heading--unknown h2 {
+  color: #252c3b !important;
+}
+.season-heading--unknown p {
+  color: #707b8b !important;
+}

@@ -211,18 +211,9 @@ function positionRoadmapMilestones() {
 }
 
 function updateRoadmapProgress(now) {
-  const start = zonedLocalToUtc(SERVER_START_LOCAL);
-  const elapsed = now.getTime() - start.getTime();
-
-  /*
-   * Use exactly the same server-day calculation as the Timeline page.
-   * The reset happens every day at 14:00 in Portugal.
-   */
-  const completedResets = Math.floor(elapsed / 86400000);
-  const currentDay = Math.min(
-    TOTAL_ROADMAP_DAYS,
-    Math.max(1, completedResets + 1)
-  );
+  const currentDay = window.SXSServers
+    ? window.SXSServers.getDay(window.SXSServers.getSelected(), now)
+    : 1;
 
   /*
    * The nodes are evenly spaced visually, but the regions do not last the
@@ -287,7 +278,9 @@ function updateRoadmapProgress(now) {
 
   const activeMilestone = confirmedMilestones[activeIndex];
   const nextMilestone = confirmedMilestones[activeIndex + 1] || null;
-  const highlightedMilestone = nextMilestone || activeMilestone;
+  const daysUntilNextMilestone = nextMilestone ? nextMilestone.day - currentDay : Infinity;
+  const nextMilestoneIsImminent = daysUntilNextMilestone >= 1 && daysUntilNextMilestone <= 5;
+  const highlightedMilestone = nextMilestoneIsImminent ? nextMilestone : activeMilestone;
 
   if (heading) {
     if (nextMilestone) {
@@ -315,75 +308,79 @@ function updateRoadmapProgress(now) {
     if (name === "ignis") return;
 
     const isCurrent = name === activeMilestone.name;
-    const isNext = Boolean(nextMilestone && name === nextMilestone.name);
+    const isNextNode = Boolean(nextMilestone && name === nextMilestone.name);
+    const isImminentNext = isNextNode && nextMilestoneIsImminent;
 
     node.classList.toggle("is-complete", milestoneDay < activeMilestone.day);
     node.classList.toggle("is-current", isCurrent);
-    node.classList.toggle("is-next", isNext);
+    node.classList.toggle("is-next", isImminentNext);
     node.classList.toggle("sxs-roadmap__node--featured", name === highlightedMilestone.name);
 
     if (label && isCurrent) {
       label.textContent = isPortuguese ? "Reino Atual" : "Current Kingdom";
-    } else if (label && isNext) {
+    } else if (label && isNextNode) {
       label.textContent = isPortuguese ? "A seguir" : "Up next";
     }
   });
 }
 
 function updateSeasonCountdown(now) {
-  const seasonDate = zonedLocalToUtc(SEASON_2_LOCAL);
-  const remaining = seasonDate.getTime() - now.getTime();
+  const selectedServer = window.SXSServers ? window.SXSServers.getSelected() : null;
+  const selectedServerDay = window.SXSServers ? window.SXSServers.getDay(selectedServer, now) : 1;
+  const milestones = [
+    { nameEn: "Server Launch", namePt: "Lançamento do servidor", day: 1 },
+    { nameEn: "Season 1", namePt: "Season 1", day: 12 },
+    { nameEn: "Season 2", namePt: "Season 2", day: 47 },
+    { nameEn: "Season 3", namePt: "Season 3", day: 114 },
+    { nameEn: "Season 4", namePt: "Season 4", day: 215 }
+  ];
+
+  const activeMilestone = [...milestones].reverse().find((milestone) => selectedServerDay >= milestone.day) || milestones[0];
+  const milestoneDate = window.SXSServers
+    ? window.SXSServers.getDateForDay(activeMilestone.day, selectedServer)
+    : zonedLocalToUtc(addCalendarDays(SERVER_START_LOCAL, activeMilestone.day - 1));
+  const displayedDuration = formatDuration(now.getTime() - milestoneDate.getTime(), true);
 
   const ids = {
-    seasonDays: "00",
-    seasonHours: "00",
-    seasonMinutes: "00",
-    seasonSeconds: "00"
+    seasonDays: displayedDuration.days,
+    seasonHours: displayedDuration.hours,
+    seasonMinutes: displayedDuration.minutes,
+    seasonSeconds: displayedDuration.seconds
   };
-
-  if (remaining > 0) {
-    const duration = formatDuration(remaining, true);
-    ids.seasonDays = duration.days;
-    ids.seasonHours = duration.hours;
-    ids.seasonMinutes = duration.minutes;
-    ids.seasonSeconds = duration.seconds;
-  }
 
   Object.entries(ids).forEach(([id, value]) => {
     const element = document.getElementById(id);
-    if (element) {
-      element.textContent = value;
-    }
+    if (element) element.textContent = value;
   });
 
   const panel = document.querySelector(".countdown-panel--season");
-  if (panel) {
-    const label = panel.querySelector(".countdown-panel__label");
-    const meta = panel.querySelector(".countdown-panel__meta");
-    const selectedLanguage = localStorage.getItem("sxs-language") || "en";
-    const isPortuguese = selectedLanguage === "pt";
+  if (!panel) return;
 
-    if (remaining <= 0) {
-      panel.classList.add("is-live");
-      if (label) {
-        label.innerHTML = `<span class="status-dot"></span> ${isPortuguese ? "A Season 2 está disponível agora" : "Season 2 is live now"}`;
-      }
+  panel.classList.add("is-live");
+  const label = panel.querySelector(".countdown-panel__label");
+  const meta = panel.querySelector(".countdown-panel__meta");
+  const isPortuguese = (localStorage.getItem("sxs-language") || "en") === "pt";
+  const milestoneName = isPortuguese ? activeMilestone.namePt : activeMilestone.nameEn;
+
+  if (label) {
+    if (activeMilestone.day === 1) {
+      label.innerHTML = `<span class="status-dot"></span> ${isPortuguese ? "Servidor lançado há" : "Server has been live for"}`;
     } else {
-      panel.classList.remove("is-live");
-      if (label) {
-        label.innerHTML = `<span class="status-dot status-dot--gold"></span> ${isPortuguese ? "A Season 2 começa em" : "Season 2 starts in"}`;
-      }
+      label.innerHTML = `<span class="status-dot"></span> ${milestoneName} ${isPortuguese ? "está ativa há" : "has been live for"}`;
     }
+  }
 
-    if (meta) {
-      meta.textContent = isPortuguese ? "21 de julho de 2026" : "21 July 2026";
-    }
+  if (meta) {
+    meta.textContent = activeMilestone.day === 1
+      ? (isPortuguese ? "Lançamento no Dia 1" : "Launched on Day 1")
+      : (isPortuguese ? `Começou no Dia ${activeMilestone.day}` : `Started on Day ${activeMilestone.day}`);
   }
 }
 
 function updateMilestoneCountdown(now) {
-  const milestoneLocal = addCalendarDays(SERVER_START_LOCAL, LOONG_HAVEN_DAY - 1);
-  const milestoneDate = zonedLocalToUtc(milestoneLocal);
+  const milestoneDate = window.SXSServers
+    ? window.SXSServers.getDateForDay(LOONG_HAVEN_DAY)
+    : zonedLocalToUtc(addCalendarDays(SERVER_START_LOCAL, LOONG_HAVEN_DAY - 1));
   const duration = formatDuration(milestoneDate.getTime() - now.getTime(), true);
 
   const values = {
