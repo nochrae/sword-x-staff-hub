@@ -1,0 +1,379 @@
+/* Sword x Staff Hub — V75 comprehensive mobile polish */
+@media (max-width: 760px) {
+  :root {
+    --mobile-page-pad: 14px;
+    --mobile-card-radius: 22px;
+  }
+
+  html { scroll-padding-top: 150px; }
+  body { width: 100%; overflow-x: hidden !important; }
+  img, svg, video, canvas { max-width: 100%; }
+
+  main,
+  .timeline-main,
+  .classes-page,
+  .tier-page,
+  .codes-main,
+  .lore-page,
+  .season1-main,
+  .season2-main,
+  .discussion-shell {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: var(--mobile-page-pad) !important;
+    padding-right: var(--mobile-page-pad) !important;
+  }
+
+  body:has(.hero--illustrated) main {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .section { padding-top: 38px; padding-bottom: 38px; }
+
+  /* Shared headings */
+  .section-heading,
+  .lore-section__heading,
+  .season2-heading,
+  .season1-heading,
+  .classes-section-heading,
+  .codes-section-heading {
+    display: block !important;
+    margin-bottom: 20px !important;
+  }
+
+  h1 { overflow-wrap: anywhere; }
+  h2, h3 { text-wrap: balance; }
+
+  /* Generic card safety */
+  .timeline-hero,
+  .roadmap-dashboard,
+  .timeline-entry__card,
+  .sidebar-card,
+  .you-are-here__panel,
+  .classes-hero__copy,
+  .classes-summary,
+  .hierarchy-overview,
+  .note-card,
+  .tree-family,
+  .region-card,
+  .region-banner,
+  .verdict-card,
+  .mode-board,
+  .rank-lane,
+  .codes-hero,
+  .codes-toolbar,
+  .code-card,
+  .redeem-guide,
+  .lore-hero,
+  .lore-index,
+  .world-feature,
+  .region-tile,
+  .region-archive,
+  .foundation-card,
+  .companion-card,
+  .hieromon-card,
+  .season2-copy-card,
+  .kingdom-feature,
+  .location-card,
+  .art-card,
+  .class-hero,
+  .season2-note,
+  .image-frame,
+  .season-summary,
+  .discussion-hero,
+  .composer-panel,
+  .post-card,
+  .discussion-sidebar .sidebar-card {
+    border-radius: var(--mobile-card-radius) !important;
+  }
+
+  /* TIMELINE */
+  .timeline-main { padding-top: 148px !important; }
+  .timeline-hero {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+    padding: 24px 18px !important;
+  }
+  .timeline-hero h1 { font-size: clamp(34px, 11vw, 50px) !important; }
+  .timeline-hero__summary,
+  .timeline-hero__meta { width: 100%; }
+  .roadmap-dashboard {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+    padding: 18px !important;
+  }
+  .roadmap-dashboard__progress,
+  .roadmap-dashboard__countdown { width: 100%; }
+  .timeline-controls {
+    position: static !important;
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+    padding: 14px !important;
+  }
+  .filter-row,
+  .timeline-filters {
+    display: flex !important;
+    gap: 8px !important;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    scrollbar-width: thin;
+  }
+  .filter-chip { flex: 0 0 auto; white-space: nowrap; }
+  .timeline-search { width: 100% !important; }
+  .timeline-layout { display: block !important; }
+  .timeline-sidebar {
+    position: static !important;
+    width: 100% !important;
+    margin-bottom: 18px;
+  }
+  .timeline-track { padding-left: 38px !important; }
+  .timeline-track::before { left: 18px !important; }
+  .timeline-entry__node { left: 7px !important; }
+  .timeline-entry__card { padding: 18px 14px !important; }
+  .timeline-entry__header { align-items: flex-start !important; gap: 10px; }
+  .timeline-entry__events { grid-template-columns: 1fr !important; }
+  .event-item { min-width: 0; padding: 15px !important; }
+
+  /* CLASSES */
+  .classes-page { padding-top: 148px !important; }
+  .classes-hero {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+  }
+  .classes-hero__copy,
+  .classes-summary { padding: 24px 18px !important; }
+  .classes-hero h1 { font-size: clamp(36px, 11vw, 52px) !important; }
+  .hierarchy-overview { padding: 22px 12px !important; overflow: hidden; }
+  .tier-labels { display: none !important; }
+  .tree-family { padding: 18px 12px !important; overflow-x: auto; }
+  .class-tree {
+    min-width: 720px;
+    transform-origin: left top;
+  }
+  .classes-notes { grid-template-columns: 1fr !important; }
+  .note-card { padding: 20px 16px !important; }
+
+  /* TIER LIST */
+  .tier-page { padding-top: 148px !important; }
+  .tier-intro--visual {
+    min-height: 0 !important;
+    padding: 24px 18px !important;
+  }
+  .tier-intro__art { display: none !important; }
+  .tier-intro h1 { font-size: clamp(35px, 11vw, 52px) !important; }
+  .region-rail {
+    display: flex !important;
+    overflow-x: auto;
+    gap: 10px !important;
+    padding-bottom: 8px;
+    scroll-snap-type: x proximity;
+  }
+  .region-card {
+    flex: 0 0 150px;
+    scroll-snap-align: start;
+  }
+  .tier-stage { display: block !important; }
+  .region-banner,
+  .verdict-card { padding: 22px 18px !important; }
+  .early-paths,
+  .mode-board,
+  .rankings-grid,
+  .path-grid { grid-template-columns: 1fr !important; }
+  .mode-switcher { overflow-x: auto; justify-content: flex-start !important; }
+  .mode-button { flex: 0 0 auto; white-space: nowrap; }
+  .rank-lane { grid-template-columns: 50px 1fr !important; padding: 14px !important; }
+  .rank-lane__classes { grid-column: 1 / -1; }
+
+  /* LORE */
+  .lore-page { padding-top: 148px !important; }
+  .lore-hero {
+    grid-template-columns: 1fr !important;
+    min-height: 0 !important;
+    padding: 24px 18px !important;
+  }
+  .lore-hero h1 { font-size: clamp(36px, 11vw, 54px) !important; }
+  .lore-hero__visual { min-height: 260px !important; }
+  .lore-index {
+    display: flex !important;
+    overflow-x: auto;
+    gap: 8px !important;
+    padding: 12px !important;
+  }
+  .lore-index a { flex: 0 0 auto; white-space: nowrap; }
+  .world-feature,
+  .region-archive__hero { grid-template-columns: 1fr !important; }
+  .region-grid,
+  .foundation-grid,
+  .companions-grid,
+  .hieromon-grid { grid-template-columns: 1fr !important; }
+  .world-feature__image,
+  .region-tile__art,
+  .foundation-card__art,
+  .companion-card__portrait,
+  .hieromon-card__art { min-height: 250px !important; }
+
+  /* CODES / CODEX / GUIDES */
+  .codes-main { padding-top: 148px !important; }
+  .codes-hero { padding: 26px 18px !important; }
+  .codes-hero h1 { font-size: clamp(38px, 12vw, 56px) !important; }
+  .codes-toolbar {
+    grid-template-columns: 1fr !important;
+    padding: 14px !important;
+  }
+  .codes-tabs,
+  .codes-filters { overflow-x: auto; justify-content: flex-start !important; }
+  .codes-list { grid-template-columns: 1fr !important; }
+  .code-card { padding: 20px 16px !important; }
+  .code-card__top,
+  .code-card__actions { align-items: flex-start !important; flex-direction: column !important; }
+  .copy-code, .copy-all { width: 100%; }
+  .placeholder-main { padding: 148px 14px 30px !important; }
+  .placeholder-card { padding: 30px 18px !important; border-radius: 24px !important; }
+  .placeholder-card h1 { font-size: clamp(38px, 12vw, 58px) !important; }
+  .guide-cover-grid { grid-template-columns: 1fr !important; }
+  .guide-cover { grid-template-rows: 220px auto !important; }
+
+  /* DISCUSSION */
+  .discussion-shell { padding-top: 148px !important; }
+  .discussion-hero {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+    padding: 26px 18px !important;
+  }
+  .discussion-hero h1 { font-size: clamp(36px, 11vw, 54px) !important; }
+  .discussion-stats { justify-content: flex-start !important; }
+  .discussion-toolbar {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+  .discussion-filters {
+    overflow-x: auto;
+    justify-content: flex-start !important;
+  }
+  .discussion-filters button { flex: 0 0 auto; white-space: nowrap; }
+  .discussion-toolbar > button { width: 100%; }
+  .discussion-layout { grid-template-columns: 1fr !important; }
+  .discussion-sidebar { order: -1; }
+  .post-card { overflow: hidden; }
+  .post-card__header,
+  .comment-card__identity { align-items: flex-start !important; }
+  .post-card__body,
+  .post-card__comments { padding: 18px 14px !important; }
+  .comment-form { grid-template-columns: 1fr !important; }
+  .comment-form button { width: 100%; }
+  .composer-grid { grid-template-columns: 1fr !important; }
+
+  /* SEASON PAGES */
+  .season1-main,
+  .season2-main { padding-top: 148px !important; }
+  .season1-hero,
+  .season2-hero,
+  .content-split,
+  .kingdom-feature,
+  .location-card,
+  .class-hero { grid-template-columns: 1fr !important; }
+  .season1-hero,
+  .season2-hero { padding: 24px 18px !important; }
+  .season1-hero h1,
+  .season2-hero h1 { font-size: clamp(38px, 12vw, 58px) !important; }
+  .season1-nav,
+  .season2-nav {
+    display: flex !important;
+    overflow-x: auto;
+    gap: 8px !important;
+  }
+  .season1-nav a,
+  .season2-nav a { flex: 0 0 auto; white-space: nowrap; }
+  .location-grid,
+  .companion-grid,
+  .season2-class-grid,
+  .season1-grid,
+  .reward-grid,
+  .gear-grid { grid-template-columns: 1fr !important; }
+  .skill-list { grid-template-columns: 1fr !important; }
+  .image-frame img,
+  .location-card img,
+  .companion-card img { max-height: 480px; object-fit: contain; }
+
+  /* ACCOUNT */
+  .account-language,
+  .avatar-language { top: 10px !important; left: 10px !important; }
+  .account-header,
+  .avatar-header {
+    position: relative !important;
+    top: 0 !important;
+    width: calc(100% - 20px) !important;
+    min-height: 66px !important;
+    margin: 62px auto 0 !important;
+    padding: 10px 12px !important;
+    border-radius: 20px !important;
+  }
+  .account-brand strong,
+  .avatar-brand strong { font-size: 15px !important; }
+  .account-brand small,
+  .avatar-brand small { font-size: 10px !important; }
+  .account-main,
+  .avatar-main {
+    width: calc(100% - 20px) !important;
+    padding: 22px 0 42px !important;
+  }
+  .account-auth,
+  .account-panel,
+  .avatar-shell { padding: 20px 16px !important; border-radius: 24px !important; }
+  .account-auth h1,
+  .avatar-intro h1 { font-size: clamp(34px, 11vw, 48px) !important; }
+  .account-tabs,
+  .avatar-tabs { width: 100%; overflow-x: auto; }
+  .account-fields,
+  .account-grid,
+  .avatar-grid { grid-template-columns: 1fr !important; }
+  .account-profile-card { grid-template-columns: auto 1fr !important; padding: 16px !important; }
+  .account-profile-card > strong { grid-column: 1 / -1; }
+  .account-readiness dl div { align-items: flex-start; }
+  .account-dashboard__bar { align-items: flex-start !important; flex-direction: column !important; gap: 12px; }
+  .account-dashboard__bar button { width: 100%; }
+  .avatar-preview-panel { flex-direction: column !important; }
+  .avatar-actions { flex-direction: column-reverse !important; }
+  .avatar-primary,
+  .avatar-secondary { width: 100%; text-align: center; }
+  .avatar-footer,
+  .account-footer { width: calc(100% - 20px) !important; }
+
+  /* Footer and safe-area */
+  .site-footer {
+    width: calc(100% - 20px) !important;
+    padding: 24px 18px calc(90px + env(safe-area-inset-bottom, 0px)) !important;
+    margin-inline: auto !important;
+    overflow: hidden;
+  }
+  .site-footer > * { min-width: 0; }
+  .site-footer p { overflow-wrap: anywhere; }
+}
+
+@media (max-width: 420px) {
+  :root { --mobile-page-pad: 10px; }
+  .timeline-main,
+  .classes-page,
+  .tier-page,
+  .codes-main,
+  .lore-page,
+  .season1-main,
+  .season2-main,
+  .discussion-shell { padding-top: 142px !important; }
+
+  .site-header,
+  body:has(.hero--illustrated) .site-header {
+    min-height: 68px;
+    padding: 9px 10px !important;
+  }
+
+  .brand__mark { width: 38px; height: 38px; flex-basis: 38px; }
+  .brand__text strong { font-size: 11px !important; max-width: 116px; }
+  .brand__text small { font-size: 9px !important; }
+
+  .discussion-stats { display: grid !important; grid-template-columns: 1fr 1fr; }
+  .discussion-stats > * { min-width: 0 !important; }
+}
