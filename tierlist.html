@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="assets/favicon.png" rel="icon" type="image/png"/>
+<title>Tier List | Sword x Staff Hub</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<link href="tierlist.css" rel="stylesheet"/>
+<link href="theme-light.css" rel="stylesheet"/>
+<link href="i18n.css" rel="stylesheet"/></head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html">
+<span class="brand__mark"><img alt="Logo Sword x Staff Hub" src="assets/sword-staff-logo.png"/></span>
+<span class="brand__text"><strong>Sword x Staff Hub</strong><small>Community guide</small></span>
+</a>
+<button aria-label="Abrir menu" class="menu-button" id="menuButton"><span></span><span></span><span></span></button>
+<nav class="main-nav" id="mainNav">
+<a href="index.html">Início</a>
+<a href="timeline.html">Timeline</a>
+<a href="classes.html">Classes</a>
+<a class="active" href="tierlist.html">Tier List</a>
+<a href="guides.html">Guias</a>
+<a href="lore.html">Lore</a>
+<a href="codex.html">Codex</a>
+<a href="discussion.html">Discussão</a>
+<a href="codes.html">Códigos</a>
+</nav>
+</header>
+<main class="tier-page">
+<section class="tier-intro tier-intro--visual">
+<div aria-hidden="true" class="tier-intro__art"><img alt="" src="assets/lore/storm-griffin.png"/></div>
+<div>
+<span class="section-kicker">Sword x Staff rankings</span>
+<h1>Tier List por Progressão</h1>
+<p>Uma leitura própria, feita por região, investimento e modo de jogo — sem replicar a estrutura visual de outros guias.</p>
+</div>
+<aside class="tier-legend">
+<span><i class="legend-dot legend-dot--red"></i>Duelist line</span>
+<span><i class="legend-dot legend-dot--orange"></i>Knight line</span>
+<span><i class="legend-dot legend-dot--blue"></i>Sorcerer line</span>
+<span><i class="legend-dot legend-dot--jade"></i>Sage line</span>
+</aside>
+</section>
+<nav aria-label="Selecionar região" class="region-rail">
+<button class="region-card active" data-tier="1"><small>T1</small><strong>Verdantglade</strong><span>Base</span></button>
+<button class="region-card" data-tier="2"><small>T2</small><strong>Cinder Ridge</strong><span>Second class</span></button>
+<button class="region-card" data-tier="3"><small>T3</small><strong>Aqualis</strong><span>Third class</span></button>
+<button class="region-card" data-tier="4"><small>T4</small><strong>Loong Haven</strong><span>Fourth class</span></button>
+<button class="region-card" data-tier="5"><small>T5</small><strong>Aethyris</strong><span>Fifth class</span></button>
+<button class="region-card" data-tier="6"><small>T6</small><strong>Hapadi</strong><span>Sixth class</span></button>
+<button class="region-card" data-tier="7"><small>T7</small><strong>Ignis</strong><span>Seventh class</span></button>
+</nav>
+<section aria-live="polite" class="tier-stage" id="tierStage"></section>
+</main>
+<script src="script.js"></script>
+<script src="experience.js"></script>
+<script src="tierlist.js"></script>
+<script src="theme-light.js"></script>
+<script defer="True" src="i18n.js"></script></body>
+</html>

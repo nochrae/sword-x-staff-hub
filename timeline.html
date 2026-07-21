@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="assets/favicon.png" rel="icon" type="image/png"/>
+<meta content="Roadmap completa de Sword x Staff, organizada por dia, região e tipo de conteúdo." name="description"/>
+<title>Timeline | Sword x Staff Hub</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<link href="timeline.css" rel="stylesheet"/>
+<link href="theme-light.css" rel="stylesheet"/>
+<link href="i18n.css" rel="stylesheet"/></head>
+<body class="timeline-page">
+<header class="site-header">
+<a class="brand" href="index.html">
+<span class="brand__mark"><img alt="Logo Sword x Staff Hub" src="assets/sword-staff-logo.png"/></span>
+<span class="brand__text"><strong>Sword x Staff Hub</strong><small>Community guide</small></span>
+</a>
+<button aria-expanded="false" aria-label="Abrir menu" class="menu-button" id="menuButton"><span></span><span></span><span></span></button>
+<nav class="main-nav" id="mainNav">
+<a href="index.html">Início</a>
+<a class="active" href="timeline.html">Timeline</a>
+<a href="classes.html">Classes</a>
+<a href="tierlist.html">Tier List</a>
+<a href="guides.html">Guias</a>
+<a href="lore.html">Lore</a>
+<a href="codex.html">Codex</a>
+<a href="discussion.html">Discussão</a>
+<a href="codes.html">Códigos</a>
+</nav>
+</header>
+<main class="timeline-main">
+<section class="timeline-hero">
+<span class="section-heading__label">Roadmap completa</span>
+<h1>Endgame Roadmap</h1>
+<p>
+        Progressão interativa desde Verdantglade até ao desbloqueio de Hapadi.
+        Pesquisa, filtra, expande cada checkpoint e marca o conteúdo já concluído.
+        Os valores de poder e os dias futuros podem mudar com patches ou manutenção.
+      </p>
+<div class="timeline-stats">
+<div><strong>215</strong><span>Dias mapeados</span></div>
+<div><strong>4</strong><span>Seasons</span></div>
+<div><strong>6</strong><span>Mudanças de classe</span></div>
+<div><strong>350M</strong><span>Barreira final</span></div>
+</div>
+</section>
+<section aria-label="Progresso pessoal da roadmap" class="roadmap-dashboard">
+<div class="roadmap-dashboard__summary">
+<span class="section-heading__label">Progresso pessoal</span>
+<strong id="completionPercent">0%</strong>
+<p id="completionText">0 de 0 checkpoints concluídos</p>
+</div>
+<div aria-hidden="true" class="roadmap-dashboard__bar">
+<span id="completionBar"></span>
+</div>
+<div class="roadmap-dashboard__actions">
+<button id="expandAll" type="button">Expandir tudo</button>
+<button id="collapseAll" type="button">Recolher tudo</button>
+<button id="resetProgress" type="button">Limpar progresso</button>
+</div>
+</section>
+<section aria-label="Filtros da timeline" class="timeline-controls">
+<div class="filter-row" id="filterRow">
+<button class="filter-chip active" data-filter="all" type="button">Tudo</button>
+<button class="filter-chip" data-filter="region" type="button">Regiões</button>
+<button class="filter-chip" data-filter="dungeon" type="button">Masmorras</button>
+<button class="filter-chip" data-filter="job" type="button">Mudanças de classe</button>
+<button class="filter-chip" data-filter="treasure" type="button">Tesouros</button>
+<button class="filter-chip" data-filter="minigame" type="button">Mini-jogos</button>
+<button class="filter-chip" data-filter="map" type="button">Mapas sazonais</button>
+<button class="filter-chip" data-filter="relic" type="button">Relíquias</button>
+<button class="filter-chip" data-filter="mythic" type="button">Míticos</button>
+</div>
+<label class="timeline-search">
+<span>Pesquisar</span>
+<input id="timelineSearch" placeholder="Ex.: Hellhold, Loong Haven, 4.ª Job..." type="search"/>
+</label>
+</section>
+<section class="current-status" id="currentStatus">
+<div>
+<span class="current-status__eyebrow"><span class="live-dot"></span> You are here</span>
+<h2 id="currentDayLabel">Dia 46</h2>
+<p id="currentRegionLabel">Aqualis · Season 1</p>
+</div>
+<div class="current-countdown">
+<span id="nextUnlockLabel">Próximo desbloqueio</span>
+<strong id="timelineCountdown">--d --h --m --s</strong>
+<small id="nextUnlockName">A calcular…</small>
+</div>
+<button class="button button--primary" id="jumpCurrent" type="button">Ir para a posição atual</button>
+</section>
+<div class="timeline-preferences">
+<label>
+<input checked="" id="autoScrollToggle" type="checkbox"/>
+        Abrir automaticamente na posição atual
+      </label>
+<label>
+<input id="completedOnlyToggle" type="checkbox"/>
+        Mostrar apenas concluídos
+      </label>
+<button id="collapsePast" type="button">Ocultar dias anteriores</button>
+</div>
+<div class="timeline-layout">
+<aside class="timeline-sidebar">
+<div class="sidebar-card">
+<span class="section-heading__label">Agora</span>
+<strong id="sideDay">Dia 46</strong>
+<p id="sideRegion">Aqualis</p>
+<div class="side-progress"><span id="sideProgressFill"></span></div>
+<dl>
+<div><dt>Próximo</dt><dd id="sideNext">Loong Haven</dd></div>
+<div><dt>Abre em</dt><dd id="sideCountdown">--</dd></div>
+<div><dt>Próximo checkpoint</dt><dd id="sideCheckpoint">Dia 47</dd></div>
+<div><dt>Poder recomendado</dt><dd id="sidePower">4M–5M</dd></div>
+<div><dt>Progresso da roadmap</dt><dd id="sidePercent">--%</dd></div>
+</dl>
+<div class="sidebar-actions">
+<button class="sidebar-action" id="sidebarJumpCurrent" type="button">Ir para “You are here”</button>
+<button class="sidebar-action" id="sidebarJumpNext" type="button">Ir para o próximo desbloqueio</button>
+</div>
+</div>
+</aside>
+<section aria-live="polite" class="timeline-track" id="timelineTrack"></section>
+</div>
+<p class="timeline-empty" hidden="" id="timelineEmpty">Nenhum evento corresponde aos filtros escolhidos.</p>
+</main>
+<script src="script.js"></script>
+<script src="timeline.js"></script>
+<script src="experience.js"></script>
+<script src="theme-light.js"></script>
+<script defer="True" src="i18n.js"></script></body>
+</html>
