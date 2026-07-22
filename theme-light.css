@@ -5377,3 +5377,86 @@ body.timeline-page .region-ambient::after {
 .aqualis-bubbles span { opacity:.42 !important; }
 .oni-mask { opacity:.20 !important; }
 .loong-cloud { opacity:.34 !important; }
+
+/* V96.6 — restore global language and account controls to the homepage positions */
+body.timeline-page .language-switcher {
+  position: fixed !important;
+  top: 16px !important;
+  left: 18px !important;
+  right: auto !important;
+  bottom: auto !important;
+  z-index: 10050 !important;
+}
+body.timeline-page .account-shortcut {
+  position: fixed !important;
+  top: 16px !important;
+  right: 18px !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: 10060 !important;
+}
+@media (max-width: 760px) {
+  body.timeline-page .language-switcher {
+    top: 10px !important;
+    left: 10px !important;
+    bottom: auto !important;
+  }
+  body.timeline-page .account-shortcut {
+    top: 10px !important;
+    right: 10px !important;
+    bottom: auto !important;
+  }
+}
+
+
+/* V96.7 — start the dashed roadmap path at the first day node */
+body.timeline-page .timeline-track::before {
+  top: var(--timeline-line-start, 0px) !important;
+}
+
+/* V96.8 — enforce line start at first visible checkpoint */
+body.timeline-page .timeline-track::before {
+  top: var(--timeline-line-start, 240px) !important;
+}
+
+/* v96.9 — replace the flat grey timeline slab with a softer in-universe panel */
+body.timeline-page .timeline-track {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid rgba(196, 156, 78, .12) !important;
+  border-radius: 34px;
+  background: linear-gradient(180deg, rgba(255, 253, 249, .72), rgba(244, 248, 245, .56)) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.76),
+    0 22px 44px rgba(103,120,132,.08);
+}
+
+body.timeline-page .timeline-track::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at top right, rgba(121, 189, 88, .10), transparent 28%),
+    radial-gradient(circle at bottom left, rgba(130, 151, 213, .08), transparent 26%),
+    linear-gradient(90deg, transparent 0, rgba(255,255,255,.26) 15%, transparent 30%, transparent 72%, rgba(255,255,255,.16) 86%, transparent 100%),
+    repeating-linear-gradient(135deg, rgba(195,154,79,.028) 0 2px, transparent 2px 22px);
+}
+
+body.timeline-page .timeline-track::before {
+  z-index: 1;
+  opacity: .82;
+}
+
+body.timeline-page .timeline-track > * {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 760px) {
+  body.timeline-page .timeline-track {
+    border-radius: 26px;
+  }
+}

@@ -1,4 +1,20 @@
 const TIMELINE_DATA = [{"day": 1, "region": "verdantglade", "season": "Janela de Lançamento", "date": "Dia 1", "items": [{"type": "region", "title": "Verdantglade", "subtitle": "Desbloqueio da região"}, {"type": "dungeon", "title": "Auroradrasil", "subtitle": "Normal · Difícil", "power": "36K"}]}, {"day": 4, "region": "cinder", "season": "Janela de Lançamento", "date": "Dia 4", "items": [{"type": "region", "title": "Cinder Ridge", "subtitle": "Desbloqueio da região"}, {"type": "job", "title": "2.ª Mudança de Classe", "subtitle": "Nível 44 · Classe Nv. 20 + 1.ª Job Nv. 18"}, {"type": "dungeon", "title": "Mecha Summit", "subtitle": "Normal · Difícil", "power": "180K"}]}, {"day": 8, "region": "cinder", "season": "Janela de Lançamento", "date": "Dia 8", "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Caixa de Relíquia Mítica — Cinder Ridge"}]}, {"day": 12, "region": "aqualis", "season": "Season 1", "date": "Dia 12", "items": [{"type": "region", "title": "Aqualis", "subtitle": "Início da Season 1 · Desbloqueio da região"}, {"type": "job", "title": "3.ª Mudança de Classe", "subtitle": "Nível 82 · Classe Nv. 48 + 2.ª Job Nv. 16"}, {"type": "dungeon", "title": "Ruínas do Palácio Oceânico", "subtitle": "Normal · Difícil", "power": "580K"}]}, {"day": 14, "region": "aqualis", "season": "Season 1", "date": "Dia 14", "estimated": true, "items": [{"type": "event", "title": "Possível Evento de Verão", "subtitle": "Rumor de 300 Frutos do Destino · Não confirmado"}]}, {"day": 15, "region": "aqualis", "season": "Season 1", "date": "Dia 15", "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Estátua da Sorte"}, {"type": "minigame", "title": "Sorteio de Bingo", "subtitle": "Mini-jogo"}]}, {"day": 22, "region": "aqualis", "season": "Season 1", "date": "Dia 22", "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Fragmento de Skill da 3.ª Job ×180"}, {"type": "minigame", "title": "Raspadinha da Sorte", "subtitle": "Mini-jogo"}]}, {"day": 24, "region": "aqualis", "season": "Season 1", "date": "Dia 24", "items": [{"type": "dungeon", "title": "Santuário Aquaorigin", "subtitle": "Requer nível 100 · Normal 930K · Difícil 1,45M · Pesadelo 2,05M", "power": "2,05M"}]}, {"day": 26, "region": "aqualis", "season": "Season 1", "date": "Dia 26", "items": [{"type": "map", "title": "Ilha Whaleback", "subtitle": "Desbloqueio de mapa sazonal"}]}, {"day": 29, "region": "aqualis", "season": "Season 1", "date": "Dia 29", "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Gema Primal"}, {"type": "minigame", "title": "Puzzle do Feneck", "subtitle": "Mini-jogo"}]}, {"day": 33, "region": "aqualis", "season": "Season 1", "date": "Dia 33", "items": [{"type": "dungeon", "title": "Hellhold", "subtitle": "Normal 2,25M · Difícil 2,75M · Pesadelo 3,9M · Inferno 6,2M", "power": "6,2M"}]}, {"day": 36, "region": "aqualis", "season": "Season 1", "date": "Dia 36", "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Caixa de Relíquia Mítica — Aqualis"}, {"type": "minigame", "title": "Sorteio de Bingo", "subtitle": "Mini-jogo"}]}, {"day": 43, "region": "aqualis", "season": "Season 1", "date": "Dia 43", "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Estátua da Sorte"}, {"type": "minigame", "title": "Raspadinha da Sorte", "subtitle": "Mini-jogo"}]}, {"day": 47, "region": "loong", "season": "Season 2", "date": "Dia 47", "items": [{"type": "region", "title": "Loong Haven", "subtitle": "Início da Season 2 · Desbloqueio da região"}, {"type": "job", "title": "4.ª Mudança de Classe", "subtitle": "Nível 106 · Classe Nv. 89 + 3.ª Job Nv. 19"}, {"type": "dungeon", "title": "Demonseal Gorge", "subtitle": "Normal · Difícil", "power": "2,35M"}, {"type": "unlock", "title": "Fantomon Adulto", "subtitle": "Desbloqueia no nível 108"}, {"type": "unlock", "title": "Torre das Gemas", "subtitle": "Desbloqueia no nível 116"}]}, {"day": 50, "region": "loong", "season": "Season 2", "date": "Dia 50", "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Fragmento de Skill da 4.ª Job ×180"}, {"type": "minigame", "title": "Puzzle do Feneck", "subtitle": "Mini-jogo"}]}, {"day": 57, "region": "loong", "season": "Season 2", "date": "Dia 57", "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Gema Primal"}, {"type": "minigame", "title": "Sorteio de Bingo", "subtitle": "Mini-jogo"}]}, {"day": 60, "region": "loong", "season": "Season 2", "date": "Dia 60", "items": [{"type": "dungeon", "title": "Descanso do Senhor da Guerra", "subtitle": "Requer nível 130 · Normal 3,55M · Difícil 5M · Pesadelo 6M", "power": "6M"}]}, {"day": 64, "region": "loong", "season": "Season 2", "date": "Dia 64", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Caixa de Relíquia Mítica — Loong Haven"}, {"type": "minigame", "title": "Raspadinha da Sorte", "subtitle": "Mini-jogo"}]}, {"day": 71, "region": "loong", "season": "Season 2", "date": "Dia 71", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Estátua da Sorte"}, {"type": "minigame", "title": "Puzzle do Feneck", "subtitle": "Mini-jogo"}, {"type": "map", "title": "Torre de Babel", "subtitle": "Desbloqueio de mapa sazonal"}]}, {"day": 73, "region": "loong", "season": "Season 2", "date": "Dia 73", "estimated": true, "items": [{"type": "dungeon", "title": "Templo Cloudcrest", "subtitle": "Normal 6,2M · Difícil 7,7M · Pesadelo 9,8M", "power": "9,8M"}]}, {"day": 78, "region": "loong", "season": "Season 2", "date": "Dia 78", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Fragmento de Skill da 4.ª Job ×180"}, {"type": "minigame", "title": "Sorteio de Bingo", "subtitle": "Mini-jogo"}, {"type": "relic", "title": "Relíquias de Loong Haven — Fase 2", "subtitle": "Desbloqueio"}]}, {"day": 85, "region": "loong", "season": "Season 2", "date": "Dia 85", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Gema Primal"}, {"type": "minigame", "title": "Raspadinha da Sorte", "subtitle": "Mini-jogo"}]}, {"day": 86, "region": "loong", "season": "Season 2", "date": "Dia 86", "estimated": true, "items": [{"type": "dungeon", "title": "Bladeshire", "subtitle": "Normal 10M · Difícil 12,5M · Pesadelo 15,8M", "power": "15,8M"}]}, {"day": 92, "region": "loong", "season": "Season 2", "date": "Dia 92", "estimated": true, "items": [{"type": "mythic", "title": "Pandarial", "subtitle": "Fantomon Mítico disponível"}, {"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Caixa de Relíquia Mítica — Loong Haven II"}, {"type": "minigame", "title": "Puzzle do Feneck", "subtitle": "Mini-jogo"}]}, {"day": 99, "region": "loong", "season": "Season 2", "date": "Dia 99", "estimated": true, "items": [{"type": "dungeon", "title": "Nave Celestial", "subtitle": "Normal 16,5M · Difícil 20M · Pesadelo 24,5M · Inferno 40M", "power": "40M"}, {"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Estátua da Sorte"}, {"type": "minigame", "title": "Sorteio de Bingo", "subtitle": "Mini-jogo"}]}, {"day": 106, "region": "loong", "season": "Season 2", "date": "Dia 106", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Fragmento de Skill da 4.ª Job ×180"}, {"type": "minigame", "title": "Raspadinha da Sorte", "subtitle": "Mini-jogo"}]}, {"day": 113, "region": "loong", "season": "Season 2", "date": "Dia 113", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Gema Primal"}, {"type": "minigame", "title": "Puzzle do Feneck", "subtitle": "Mini-jogo"}]}, {"day": 114, "region": "aethyris", "season": "Season 3", "date": "Dia 114", "estimated": true, "items": [{"type": "region", "title": "Aethyris", "subtitle": "Início da Season 3 · Desbloqueio do mapa"}, {"type": "job", "title": "5.ª Mudança de Classe", "subtitle": "Nível 136 · Classe Nv. 180 + 4.ª Job Nv. 40"}, {"type": "dungeon", "title": "Árvore Espiral de Cristal", "subtitle": "Normal · Difícil", "power": "9M"}]}, {"day": 120, "region": "aethyris", "season": "Season 3", "date": "Dia 120", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caixa do Tesouro", "subtitle": "Caixa de Relíquia Mítica — Aethyris"}, {"type": "minigame", "title": "Sorteio de Bingo", "subtitle": "Mini-jogo"}]}, {"day": 127, "region": "aethyris", "season": "Season 3", "date": "Dia 127", "estimated": true, "items": [{"type": "dungeon", "title": "Jardim da Flor Eterna", "subtitle": "Requer nível 160 · Normal 12,5M · Difícil 15M · Pesadelo 18M · Inferno 28,5M", "power": "28,5M"}, {"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Estátua da Sorte / Árvore Divina Dourada"}, {"type": "minigame", "title": "Raspadinha da Sorte", "subtitle": "Mini-jogo"}]}, {"day": 128, "region": "aethyris", "season": "Season 3", "date": "Dia 128", "estimated": true, "items": [{"type": "map", "title": "Cruzeiro pelo Mar Estrelado", "subtitle": "Desbloqueio de mapa sazonal"}]}, {"day": 134, "region": "aethyris", "season": "Season 3", "date": "Dia 134", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Fragmento de Skill da 5.ª Job ×180"}, {"type": "minigame", "title": "Puzzle do Feneck", "subtitle": "Mini-jogo"}]}, {"day": 141, "region": "aethyris", "season": "Season 3", "date": "Dia 141", "estimated": true, "items": [{"type": "dungeon", "title": "Fortaleza do Abismo de Batalha", "subtitle": "Normal 20M · Difícil 26M · Pesadelo 30M · Inferno 46M", "power": "46M"}, {"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Gema Primal / Pedra Filosofal"}, {"type": "minigame", "title": "Sorteio de Bingo", "subtitle": "Mini-jogo"}]}, {"day": 144, "region": "aethyris", "season": "Season 3", "date": "Dia 144", "estimated": true, "items": [{"type": "relic", "title": "Relíquias de Aethyris — Fase 2", "subtitle": "Desbloqueio"}]}, {"day": 148, "region": "aethyris", "season": "Season 3", "date": "Dia 148", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Caixa de Relíquia Mítica — Aethyris II"}, {"type": "minigame", "title": "Raspadinha da Sorte", "subtitle": "Mini-jogo"}]}, {"day": 155, "region": "aethyris", "season": "Season 3", "date": "Dia 155", "estimated": true, "items": [{"type": "dungeon", "title": "Jardim da Purificação", "subtitle": "Normal 32,5M · Difícil 43M · Pesadelo 50,5M · Inferno 75M", "power": "75M"}, {"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Estátua da Sorte / Árvore Divina Dourada"}, {"type": "minigame", "title": "Puzzle do Feneck", "subtitle": "Mini-jogo"}]}, {"day": 160, "region": "aethyris", "season": "Season 3", "date": "Dia 160", "estimated": true, "items": [{"type": "mythic", "title": "Espírito Estelar Arco-Íris", "subtitle": "Fantomon Mítico disponível"}]}, {"day": 162, "region": "aethyris", "season": "Season 3", "date": "Dia 162", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Fragmento de Skill da 5.ª Job ×180"}, {"type": "minigame", "title": "Sorteio de Bingo", "subtitle": "Mini-jogo"}]}, {"day": 169, "region": "aethyris", "season": "Season 3", "date": "Dia 169", "estimated": true, "items": [{"type": "dungeon", "title": "Templo da Ordem", "subtitle": "Normal 55M · Difícil 65M · Pesadelo 82M · Inferno 115M", "power": "115M"}, {"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Gema Primal / Pedra Filosofal"}, {"type": "minigame", "title": "Raspadinha da Sorte", "subtitle": "Mini-jogo"}]}, {"day": 174, "region": "aethyris", "season": "Season 3", "date": "Dia 174", "estimated": true, "items": [{"type": "relic", "title": "Relíquias de Aethyris — Fase 3", "subtitle": "Desbloqueio"}]}, {"day": 176, "region": "aethyris", "season": "Season 3", "date": "Dia 176", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Caixa de Relíquia Mítica — Aethyris III"}, {"type": "minigame", "title": "Puzzle do Feneck", "subtitle": "Mini-jogo"}]}, {"day": 183, "region": "aethyris", "season": "Season 3", "date": "Dia 183", "estimated": true, "items": [{"type": "dungeon", "title": "Torre do Sol Ardente", "subtitle": "Normal 84,5M · Difícil 100M · Pesadelo 120M · Inferno 180M", "power": "180M"}, {"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Estátua da Sorte / Árvore Divina Dourada"}, {"type": "minigame", "title": "Sorteio de Bingo", "subtitle": "Mini-jogo"}]}, {"day": 190, "region": "aethyris", "season": "Season 3", "date": "Dia 190", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Fragmento de Skill da 5.ª Job ×180"}, {"type": "minigame", "title": "Raspadinha da Sorte", "subtitle": "Mini-jogo"}]}, {"day": 197, "region": "aethyris", "season": "Season 3", "date": "Dia 197", "estimated": true, "items": [{"type": "dungeon", "title": "Ninho do Soberano", "subtitle": "Normal 125M · Difícil 145M · Pesadelo 180M · Inferno 250M", "power": "250M"}, {"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Gema Primal / Pedra Filosofal"}, {"type": "minigame", "title": "Puzzle do Feneck", "subtitle": "Mini-jogo"}]}, {"day": 203, "region": "aethyris", "season": "Season 3", "date": "Dia 203", "estimated": true, "items": [{"type": "dungeon", "title": "Ninho do Soberano — Abismo", "subtitle": "Barreira final de poder", "power": "350M"}]}, {"day": 204, "region": "aethyris", "season": "Season 3", "date": "Dia 204", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Caixa de Relíquia Mítica — Aethyris III"}, {"type": "minigame", "title": "Sorteio de Bingo", "subtitle": "Mini-jogo"}]}, {"day": 211, "region": "aethyris", "season": "Season 3", "date": "Dia 211", "estimated": true, "items": [{"type": "treasure", "title": "Grande Caça ao Tesouro", "subtitle": "Estátua da Sorte / Árvore Divina Dourada"}, {"type": "minigame", "title": "Raspadinha da Sorte", "subtitle": "Mini-jogo"}]}, {"day": 215, "region": "hapadi", "season": "Season 4", "date": "Dia 215", "estimated": true, "items": [{"type": "region", "title": "Hapadi", "subtitle": "Início da Season 4 · Desbloqueio da região"}, {"type": "job", "title": "6.ª Mudança de Classe", "subtitle": "Nível 172 · Classe Nv. 280 + 5.ª Job Nv. 50"}]}];
+const DUNGEON_ART = {
+  "auroradrasil": "assets/dungeons/auroradrasil.png",
+  "mecha summit": "assets/dungeons/mecha-summit.png",
+  "ruínas do palácio oceânico": "assets/dungeons/ocean-palace-ruins.png",
+  "ocean palace ruins": "assets/dungeons/ocean-palace-ruins.png",
+  "santuário aquaorigin": "assets/dungeons/aquaorigin-sanctuary.png",
+  "aquaorigin sanctuary": "assets/dungeons/aquaorigin-sanctuary.png",
+  "hellhold": "assets/dungeons/hellhold.png",
+  "demonseal gorge": "assets/dungeons/demonseal-gorge.png"
+};
+
+function dungeonArtFor(item) {
+  if (!item || item.type !== "dungeon") return "";
+  return DUNGEON_ART[String(item.title || "").trim().toLowerCase()] || "";
+}
+
 
 const UNKNOWN_SEASON_MILESTONES = [
   {
@@ -216,14 +232,22 @@ function renderTimeline() {
     article.dataset.region = entry.region;
     article.dataset.types = entry.items.map((item) => item.type).join(" ");
 
-    const itemsHtml = entry.items.map((item) => `
-      <div class="event-item" data-item-type="${item.type}">
-        <span class="event-item__type">${TYPE_LABELS[item.type] || item.type}</span>
-        <h3>${item.title}</h3>
-        <p>${item.subtitle}</p>
-        ${item.power ? `<span class="power-badge">${item.power}</span>` : ""}
+    const itemsHtml = entry.items.map((item) => {
+      const dungeonArt = dungeonArtFor(item);
+      const isDungeon = item.type === "dungeon";
+      const dungeonLabel = document.documentElement.lang === "pt" ? "Marco de dungeon" : "Dungeon milestone";
+      return `
+      <div class="event-item${isDungeon ? " event-item--dungeon" : ""}${dungeonArt ? " event-item--with-art" : ""}" data-item-type="${item.type}"${isDungeon ? ` data-dungeon-label="${dungeonLabel}"` : ""}>
+        <div class="event-item__copy">
+          <span class="event-item__type">${TYPE_LABELS[item.type] || item.type}</span>
+          <h3>${item.title}</h3>
+          <p>${item.subtitle}</p>
+          ${item.power ? `<span class="power-badge">${item.power}</span>` : ""}
+        </div>
+        ${dungeonArt ? `<div class="event-item__art-wrap"><img class="event-item__art" src="${dungeonArt}" alt="${item.title}" loading="lazy" decoding="async"></div>` : ""}
       </div>
-    `).join("");
+    `;
+    }).join("");
 
     article.innerHTML = `
       <div class="timeline-entry__node">${entry.day}</div>
@@ -536,3 +560,42 @@ renderTimeline();
 updateCollapseButton();
 updateTimelineStatus();
 setInterval(updateTimelineStatus, 1000);
+
+
+/* V96.7 — remove the dashed path above Day 1 / first visible checkpoint */
+(function setupTimelineLineStart() {
+  const updateLineStart = () => {
+    const timelineTrack = document.getElementById("timelineTrack");
+    if (!timelineTrack) return;
+
+    const firstVisibleEntry = [...timelineTrack.querySelectorAll(".timeline-entry")].find(
+      (entry) => !entry.classList.contains("hidden")
+    );
+    const firstNode = firstVisibleEntry?.querySelector(".timeline-entry__node");
+    if (!firstNode) {
+      timelineTrack.style.setProperty("--timeline-line-start", "0px");
+      return;
+    }
+
+    const trackRect = timelineTrack.getBoundingClientRect();
+    const nodeRect = firstNode.getBoundingClientRect();
+    const nodeCenter = nodeRect.top - trackRect.top + nodeRect.height / 2;
+    timelineTrack.style.setProperty("--timeline-line-start", `${Math.max(0, nodeCenter)}px`);
+  };
+
+  const scheduleUpdate = () => requestAnimationFrame(updateLineStart);
+  window.addEventListener("load", scheduleUpdate);
+  window.addEventListener("resize", scheduleUpdate);
+
+  const timelineTrack = document.getElementById("timelineTrack");
+  if (timelineTrack) {
+    new MutationObserver(scheduleUpdate).observe(timelineTrack, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["class"]
+    });
+  }
+
+  scheduleUpdate();
+})();

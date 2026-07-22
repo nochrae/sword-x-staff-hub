@@ -34,18 +34,14 @@
     // Hero, progress and controls remain neutral. Verdant begins only when its banner reaches the reading zone.
     if (firstRect.top > readingY) return "neutral";
 
+    // Keep the current region active until the next region banner itself reaches
+    // the reading line. This prevents Loong Haven from activating while the user
+    // is still navigating Aqualis checkpoints.
     let active = list[0];
-    for (let i = 0; i < list.length; i += 1) {
-      const current = list[i];
-      const next = list[i + 1];
-      const currentRect = current.getBoundingClientRect();
-      const nextRect = next ? next.getBoundingClientRect() : null;
-      const boundary = nextRect ? (currentRect.top + nextRect.top) / 2 : Infinity;
-      if (readingY < boundary) {
-        active = current;
-        break;
-      }
-      active = current;
+    for (const heading of list) {
+      const rect = heading.getBoundingClientRect();
+      if (rect.top <= readingY) active = heading;
+      else break;
     }
     return regionFromHeading(active);
   }
