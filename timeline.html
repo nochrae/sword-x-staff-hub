@@ -15,26 +15,48 @@
 <link href="theme-light.css" rel="stylesheet"/>
 <link href="i18n.css" rel="stylesheet"/><link href="mobile-polish.css" rel="stylesheet"/>
 </head>
-<body class="timeline-page">
+<body class="timeline-page" data-timeline-region="neutral">
 <div class="timeline-atmosphere" aria-hidden="true">
-  <div class="timeline-clouds timeline-clouds--one"></div>
-  <div class="timeline-clouds timeline-clouds--two"></div>
-  <div class="timeline-clouds timeline-clouds--three"></div>
-  <div class="timeline-leaves">
-    <span class="timeline-leaf timeline-leaf--1"></span>
-    <span class="timeline-leaf timeline-leaf--2"></span>
-    <span class="timeline-leaf timeline-leaf--3"></span>
-    <span class="timeline-leaf timeline-leaf--4"></span>
-    <span class="timeline-leaf timeline-leaf--5"></span>
-    <span class="timeline-leaf timeline-leaf--6"></span>
-    <span class="timeline-leaf timeline-leaf--7"></span>
-    <span class="timeline-leaf timeline-leaf--8"></span>
-    <span class="timeline-leaf timeline-leaf--9"></span>
-    <span class="timeline-leaf timeline-leaf--10"></span>
-    <span class="timeline-leaf timeline-leaf--11"></span>
-    <span class="timeline-leaf timeline-leaf--12"></span>
+  <div class="region-ambient region-ambient--verdant">
+    <div class="verdant-glow"></div>
+    <div class="verdant-leaves">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="region-ambient region-ambient--cinder">
+    <div class="cinder-mountains cinder-mountains--far"></div>
+    <div class="cinder-mountains cinder-mountains--near"></div>
+    <div class="cinder-mist cinder-mist--one"></div>
+    <div class="cinder-mist cinder-mist--two"></div>
+    <div class="cinder-dust"></div>
+  </div>
+  <div class="region-ambient region-ambient--aqualis">
+    <div class="aqualis-ripples"></div>
+    <div class="aqualis-bubbles">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="aqualis-masks">
+      <span class="oni-mask oni-mask--1"></span><span class="oni-mask oni-mask--2"></span>
+      <span class="oni-mask oni-mask--3"></span><span class="oni-mask oni-mask--4"></span>
+    </div>
+  </div>
+  <div class="region-ambient region-ambient--loong">
+    <div class="loong-cloud loong-cloud--one"></div>
+    <div class="loong-cloud loong-cloud--two"></div>
+    <div class="loong-cloud loong-cloud--three"></div>
+    <div class="loong-leaves">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="region-ambient region-ambient--neutral">
+    <div class="neutral-mist neutral-mist--one"></div>
+    <div class="neutral-mist neutral-mist--two"></div>
   </div>
 </div>
+
 <header class="site-header">
 <a class="brand" href="index.html">
 <span class="brand__mark"><img alt="Logo Sword x Staff Hub" src="assets/sword-staff-logo.png"/></span>
@@ -129,6 +151,7 @@
 <script src="server-config.js"></script>
 <script src="script.js"></script>
 <script src="timeline.js"></script>
+<script src="timeline-atmosphere.js"></script>
 <script src="experience.js"></script>
 <script src="theme-light.js"></script>
 <script defer="True" src="i18n.js"></script></body>
